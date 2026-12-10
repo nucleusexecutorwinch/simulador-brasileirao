@@ -1,0 +1,3453 @@
+{
+ "temporada": 2025,
+ "competicao": "Campeonato Brasileiro Série A",
+ "clubes": [
+  "Atlético-MG",
+  "Bahia",
+  "Botafogo",
+  "Bragantino",
+  "Ceará",
+  "Corinthians",
+  "Cruzeiro",
+  "Flamengo",
+  "Fluminense",
+  "Fortaleza",
+  "Grêmio",
+  "Internacional",
+  "Juventude",
+  "Mirassol",
+  "Palmeiras",
+  "Santos",
+  "Sport",
+  "São Paulo",
+  "Vasco",
+  "Vitória"
+ ],
+ "jogos_por_rodada": 10,
+ "rodadas": 38,
+ "fontes": {
+  "openfootball": "https://github.com/openfootball/football.json (2025/br.1.json, CC0-1.0)"
+ },
+ "jogos": [
+  {
+   "rodada": 1,
+   "data": "2025-03-29",
+   "casa": "Cruzeiro",
+   "fora": "Mirassol",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2025-03-29",
+   "casa": "Flamengo",
+   "fora": "Internacional",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2025-03-29",
+   "casa": "Fortaleza",
+   "fora": "Fluminense",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2025-03-29",
+   "casa": "Grêmio",
+   "fora": "Atlético-MG",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2025-03-29",
+   "casa": "Juventude",
+   "fora": "Vitória",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2025-03-29",
+   "casa": "São Paulo",
+   "fora": "Sport",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2025-03-30",
+   "casa": "Bahia",
+   "fora": "Corinthians",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2025-03-30",
+   "casa": "Palmeiras",
+   "fora": "Botafogo",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2025-03-30",
+   "casa": "Vasco",
+   "fora": "Santos",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2025-03-31",
+   "casa": "Bragantino",
+   "fora": "Ceará",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2025-04-05",
+   "casa": "Botafogo",
+   "fora": "Juventude",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2025-04-05",
+   "casa": "Ceará",
+   "fora": "Grêmio",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2025-04-05",
+   "casa": "Corinthians",
+   "fora": "Vasco",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2025-04-06",
+   "casa": "Atlético-MG",
+   "fora": "São Paulo",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2025-04-06",
+   "casa": "Fluminense",
+   "fora": "Bragantino",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2025-04-06",
+   "casa": "Internacional",
+   "fora": "Cruzeiro",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2025-04-06",
+   "casa": "Mirassol",
+   "fora": "Fortaleza",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2025-04-06",
+   "casa": "Santos",
+   "fora": "Bahia",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2025-04-06",
+   "casa": "Sport",
+   "fora": "Palmeiras",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2025-04-06",
+   "casa": "Vitória",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2025-04-12",
+   "casa": "Bragantino",
+   "fora": "Botafogo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2025-04-12",
+   "casa": "Juventude",
+   "fora": "Ceará",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2025-04-12",
+   "casa": "Palmeiras",
+   "fora": "Corinthians",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2025-04-12",
+   "casa": "Vasco",
+   "fora": "Sport",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2025-04-13",
+   "casa": "Atlético-MG",
+   "fora": "Vitória",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2025-04-13",
+   "casa": "Bahia",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2025-04-13",
+   "casa": "Fluminense",
+   "fora": "Santos",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2025-04-13",
+   "casa": "Fortaleza",
+   "fora": "Internacional",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2025-04-13",
+   "casa": "Grêmio",
+   "fora": "Flamengo",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2025-04-13",
+   "casa": "São Paulo",
+   "fora": "Cruzeiro",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2025-04-15",
+   "casa": "Ceará",
+   "fora": "Vasco",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2025-04-16",
+   "casa": "Botafogo",
+   "fora": "São Paulo",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2025-04-16",
+   "casa": "Corinthians",
+   "fora": "Fluminense",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2025-04-16",
+   "casa": "Flamengo",
+   "fora": "Juventude",
+   "gols_casa": 6,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2025-04-16",
+   "casa": "Internacional",
+   "fora": "Palmeiras",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2025-04-16",
+   "casa": "Mirassol",
+   "fora": "Grêmio",
+   "gols_casa": 4,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2025-04-16",
+   "casa": "Santos",
+   "fora": "Atlético-MG",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2025-04-16",
+   "casa": "Sport",
+   "fora": "Bragantino",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2025-04-16",
+   "casa": "Vitória",
+   "fora": "Fortaleza",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2025-04-17",
+   "casa": "Cruzeiro",
+   "fora": "Bahia",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2025-04-19",
+   "casa": "Corinthians",
+   "fora": "Sport",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2025-04-19",
+   "casa": "Grêmio",
+   "fora": "Internacional",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2025-04-19",
+   "casa": "Vasco",
+   "fora": "Flamengo",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2025-04-20",
+   "casa": "Atlético-MG",
+   "fora": "Botafogo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2025-04-20",
+   "casa": "Bragantino",
+   "fora": "Cruzeiro",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2025-04-20",
+   "casa": "Fluminense",
+   "fora": "Vitória",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2025-04-20",
+   "casa": "Fortaleza",
+   "fora": "Palmeiras",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2025-04-20",
+   "casa": "Juventude",
+   "fora": "Mirassol",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2025-04-20",
+   "casa": "São Paulo",
+   "fora": "Santos",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2025-04-21",
+   "casa": "Bahia",
+   "fora": "Ceará",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2025-04-26",
+   "casa": "Botafogo",
+   "fora": "Fluminense",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2025-04-26",
+   "casa": "Ceará",
+   "fora": "São Paulo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2025-04-26",
+   "casa": "Internacional",
+   "fora": "Juventude",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2025-04-26",
+   "casa": "Mirassol",
+   "fora": "Atlético-MG",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2025-04-26",
+   "casa": "Sport",
+   "fora": "Fortaleza",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2025-04-27",
+   "casa": "Cruzeiro",
+   "fora": "Vasco",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2025-04-27",
+   "casa": "Flamengo",
+   "fora": "Corinthians",
+   "gols_casa": 4,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2025-04-27",
+   "casa": "Palmeiras",
+   "fora": "Bahia",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2025-04-27",
+   "casa": "Santos",
+   "fora": "Bragantino",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2025-04-27",
+   "casa": "Vitória",
+   "fora": "Grêmio",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2025-05-02",
+   "casa": "São Paulo",
+   "fora": "Fortaleza",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2025-05-03",
+   "casa": "Bahia",
+   "fora": "Botafogo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2025-05-03",
+   "casa": "Ceará",
+   "fora": "Vitória",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2025-05-03",
+   "casa": "Corinthians",
+   "fora": "Internacional",
+   "gols_casa": 4,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2025-05-03",
+   "casa": "Fluminense",
+   "fora": "Sport",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2025-05-04",
+   "casa": "Cruzeiro",
+   "fora": "Flamengo",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2025-05-04",
+   "casa": "Grêmio",
+   "fora": "Santos",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2025-05-04",
+   "casa": "Vasco",
+   "fora": "Palmeiras",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2025-05-05",
+   "casa": "Bragantino",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2025-05-05",
+   "casa": "Juventude",
+   "fora": "Atlético-MG",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2025-05-10",
+   "casa": "Flamengo",
+   "fora": "Bahia",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2025-05-10",
+   "casa": "Fortaleza",
+   "fora": "Juventude",
+   "gols_casa": 5,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2025-05-10",
+   "casa": "Grêmio",
+   "fora": "Bragantino",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2025-05-10",
+   "casa": "Mirassol",
+   "fora": "Corinthians",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2025-05-10",
+   "casa": "Vitória",
+   "fora": "Vasco",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2025-05-11",
+   "casa": "Atlético-MG",
+   "fora": "Fluminense",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2025-05-11",
+   "casa": "Botafogo",
+   "fora": "Internacional",
+   "gols_casa": 4,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2025-05-11",
+   "casa": "Palmeiras",
+   "fora": "São Paulo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2025-05-11",
+   "casa": "Sport",
+   "fora": "Cruzeiro",
+   "gols_casa": 0,
+   "gols_fora": 4,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2025-05-12",
+   "casa": "Santos",
+   "fora": "Ceará",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2025-05-17",
+   "casa": "Ceará",
+   "fora": "Sport",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2025-05-17",
+   "casa": "São Paulo",
+   "fora": "Grêmio",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2025-05-17",
+   "casa": "Vasco",
+   "fora": "Fortaleza",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2025-05-18",
+   "casa": "Bahia",
+   "fora": "Vitória",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2025-05-18",
+   "casa": "Bragantino",
+   "fora": "Palmeiras",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2025-05-18",
+   "casa": "Corinthians",
+   "fora": "Santos",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2025-05-18",
+   "casa": "Cruzeiro",
+   "fora": "Atlético-MG",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2025-05-18",
+   "casa": "Flamengo",
+   "fora": "Botafogo",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2025-05-18",
+   "casa": "Internacional",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2025-05-18",
+   "casa": "Juventude",
+   "fora": "Fluminense",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2025-05-24",
+   "casa": "Atlético-MG",
+   "fora": "Corinthians",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2025-05-24",
+   "casa": "Fluminense",
+   "fora": "Vasco",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2025-05-24",
+   "casa": "São Paulo",
+   "fora": "Mirassol",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2025-05-25",
+   "casa": "Fortaleza",
+   "fora": "Cruzeiro",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2025-05-25",
+   "casa": "Grêmio",
+   "fora": "Bahia",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2025-05-25",
+   "casa": "Palmeiras",
+   "fora": "Flamengo",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2025-05-25",
+   "casa": "Sport",
+   "fora": "Internacional",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2025-05-25",
+   "casa": "Vitória",
+   "fora": "Santos",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2025-05-26",
+   "casa": "Bragantino",
+   "fora": "Juventude",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2025-06-04",
+   "casa": "Botafogo",
+   "fora": "Ceará",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2025-05-31",
+   "casa": "Bahia",
+   "fora": "São Paulo",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2025-05-31",
+   "casa": "Vasco",
+   "fora": "Bragantino",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2025-06-01",
+   "casa": "Ceará",
+   "fora": "Atlético-MG",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2025-06-01",
+   "casa": "Corinthians",
+   "fora": "Vitória",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2025-06-01",
+   "casa": "Cruzeiro",
+   "fora": "Palmeiras",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2025-06-01",
+   "casa": "Flamengo",
+   "fora": "Fortaleza",
+   "gols_casa": 5,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2025-06-01",
+   "casa": "Internacional",
+   "fora": "Fluminense",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2025-06-01",
+   "casa": "Juventude",
+   "fora": "Grêmio",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2025-06-01",
+   "casa": "Mirassol",
+   "fora": "Sport",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2025-06-01",
+   "casa": "Santos",
+   "fora": "Botafogo",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2025-06-12",
+   "casa": "Atlético-MG",
+   "fora": "Internacional",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2025-06-12",
+   "casa": "Bragantino",
+   "fora": "Bahia",
+   "gols_casa": 0,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2025-06-12",
+   "casa": "Fortaleza",
+   "fora": "Santos",
+   "gols_casa": 2,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2025-06-12",
+   "casa": "Grêmio",
+   "fora": "Corinthians",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2025-06-12",
+   "casa": "São Paulo",
+   "fora": "Vasco",
+   "gols_casa": 1,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2025-06-12",
+   "casa": "Vitória",
+   "fora": "Cruzeiro",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2025-09-17",
+   "casa": "Botafogo",
+   "fora": "Mirassol",
+   "gols_casa": 3,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2025-10-11",
+   "casa": "Palmeiras",
+   "fora": "Juventude",
+   "gols_casa": 4,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2025-10-29",
+   "casa": "Fluminense",
+   "fora": "Ceará",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2025-11-15",
+   "casa": "Sport",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 5,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2025-07-12",
+   "casa": "Bahia",
+   "fora": "Atlético-MG",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2025-07-12",
+   "casa": "Flamengo",
+   "fora": "São Paulo",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2025-07-12",
+   "casa": "Internacional",
+   "fora": "Vitória",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2025-07-12",
+   "casa": "Vasco",
+   "fora": "Botafogo",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2025-07-13",
+   "casa": "Corinthians",
+   "fora": "Bragantino",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2025-07-13",
+   "casa": "Cruzeiro",
+   "fora": "Grêmio",
+   "gols_casa": 4,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2025-07-13",
+   "casa": "Fortaleza",
+   "fora": "Ceará",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2025-07-14",
+   "casa": "Juventude",
+   "fora": "Sport",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2025-10-08",
+   "casa": "Mirassol",
+   "fora": "Fluminense",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2025-11-15",
+   "casa": "Santos",
+   "fora": "Palmeiras",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2025-07-16",
+   "casa": "Botafogo",
+   "fora": "Vitória",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2025-07-16",
+   "casa": "Bragantino",
+   "fora": "São Paulo",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2025-07-16",
+   "casa": "Ceará",
+   "fora": "Corinthians",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2025-07-16",
+   "casa": "Palmeiras",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2025-07-16",
+   "casa": "Santos",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2025-07-17",
+   "casa": "Fluminense",
+   "fora": "Cruzeiro",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2025-07-29",
+   "casa": "Grêmio",
+   "fora": "Fortaleza",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2025-08-20",
+   "casa": "Juventude",
+   "fora": "Vasco",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2025-10-08",
+   "casa": "Atlético-MG",
+   "fora": "Sport",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2025-10-22",
+   "casa": "Bahia",
+   "fora": "Internacional",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2025-07-19",
+   "casa": "Fortaleza",
+   "fora": "Bahia",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2025-07-19",
+   "casa": "Mirassol",
+   "fora": "Santos",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2025-07-19",
+   "casa": "São Paulo",
+   "fora": "Corinthians",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2025-07-19",
+   "casa": "Vasco",
+   "fora": "Grêmio",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2025-07-20",
+   "casa": "Cruzeiro",
+   "fora": "Juventude",
+   "gols_casa": 4,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2025-07-20",
+   "casa": "Flamengo",
+   "fora": "Fluminense",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2025-07-20",
+   "casa": "Internacional",
+   "fora": "Ceará",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2025-07-20",
+   "casa": "Palmeiras",
+   "fora": "Atlético-MG",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2025-07-20",
+   "casa": "Sport",
+   "fora": "Botafogo",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2025-07-20",
+   "casa": "Vitória",
+   "fora": "Bragantino",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2025-07-23",
+   "casa": "Bragantino",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2025-07-23",
+   "casa": "Ceará",
+   "fora": "Mirassol",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2025-07-23",
+   "casa": "Corinthians",
+   "fora": "Cruzeiro",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2025-07-23",
+   "casa": "Fluminense",
+   "fora": "Palmeiras",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2025-07-23",
+   "casa": "Santos",
+   "fora": "Internacional",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2025-07-23",
+   "casa": "Vitória",
+   "fora": "Sport",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2025-07-24",
+   "casa": "Juventude",
+   "fora": "São Paulo",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2025-09-24",
+   "casa": "Grêmio",
+   "fora": "Botafogo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2025-09-24",
+   "casa": "Vasco",
+   "fora": "Bahia",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2025-11-12",
+   "casa": "Atlético-MG",
+   "fora": "Fortaleza",
+   "gols_casa": 3,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2025-07-26",
+   "casa": "Botafogo",
+   "fora": "Corinthians",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2025-07-26",
+   "casa": "Fortaleza",
+   "fora": "Bragantino",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2025-07-26",
+   "casa": "Mirassol",
+   "fora": "Vitória",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2025-07-26",
+   "casa": "Palmeiras",
+   "fora": "Grêmio",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2025-07-26",
+   "casa": "Sport",
+   "fora": "Santos",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2025-07-27",
+   "casa": "Bahia",
+   "fora": "Juventude",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2025-07-27",
+   "casa": "Cruzeiro",
+   "fora": "Ceará",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2025-07-27",
+   "casa": "Flamengo",
+   "fora": "Atlético-MG",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2025-07-27",
+   "casa": "Internacional",
+   "fora": "Vasco",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2025-07-27",
+   "casa": "São Paulo",
+   "fora": "Fluminense",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2025-08-02",
+   "casa": "Fluminense",
+   "fora": "Grêmio",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2025-08-02",
+   "casa": "Mirassol",
+   "fora": "Vasco",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2025-08-02",
+   "casa": "Sport",
+   "fora": "Bahia",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2025-08-03",
+   "casa": "Atlético-MG",
+   "fora": "Bragantino",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2025-08-03",
+   "casa": "Botafogo",
+   "fora": "Cruzeiro",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2025-08-03",
+   "casa": "Ceará",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2025-08-03",
+   "casa": "Corinthians",
+   "fora": "Fortaleza",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2025-08-03",
+   "casa": "Internacional",
+   "fora": "São Paulo",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2025-08-03",
+   "casa": "Vitória",
+   "fora": "Palmeiras",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2025-08-04",
+   "casa": "Santos",
+   "fora": "Juventude",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2025-08-09",
+   "casa": "Bahia",
+   "fora": "Fluminense",
+   "gols_casa": 3,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2025-08-09",
+   "casa": "Bragantino",
+   "fora": "Internacional",
+   "gols_casa": 1,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2025-08-09",
+   "casa": "Flamengo",
+   "fora": "Mirassol",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2025-08-09",
+   "casa": "Fortaleza",
+   "fora": "Botafogo",
+   "gols_casa": 0,
+   "gols_fora": 5,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2025-08-09",
+   "casa": "São Paulo",
+   "fora": "Vitória",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2025-08-10",
+   "casa": "Cruzeiro",
+   "fora": "Santos",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2025-08-10",
+   "casa": "Grêmio",
+   "fora": "Sport",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2025-08-10",
+   "casa": "Palmeiras",
+   "fora": "Ceará",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2025-08-10",
+   "casa": "Vasco",
+   "fora": "Atlético-MG",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2025-08-11",
+   "casa": "Juventude",
+   "fora": "Corinthians",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2025-08-16",
+   "casa": "Ceará",
+   "fora": "Bragantino",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2025-08-16",
+   "casa": "Corinthians",
+   "fora": "Bahia",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2025-08-16",
+   "casa": "Fluminense",
+   "fora": "Fortaleza",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2025-08-16",
+   "casa": "Sport",
+   "fora": "São Paulo",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2025-08-16",
+   "casa": "Vitória",
+   "fora": "Juventude",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2025-08-17",
+   "casa": "Atlético-MG",
+   "fora": "Grêmio",
+   "gols_casa": 1,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2025-08-17",
+   "casa": "Botafogo",
+   "fora": "Palmeiras",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2025-08-17",
+   "casa": "Internacional",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2025-08-17",
+   "casa": "Santos",
+   "fora": "Vasco",
+   "gols_casa": 0,
+   "gols_fora": 6,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2025-08-18",
+   "casa": "Mirassol",
+   "fora": "Cruzeiro",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2025-08-23",
+   "casa": "Bragantino",
+   "fora": "Fluminense",
+   "gols_casa": 4,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2025-08-23",
+   "casa": "Cruzeiro",
+   "fora": "Internacional",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2025-08-23",
+   "casa": "Grêmio",
+   "fora": "Ceará",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2025-08-24",
+   "casa": "Bahia",
+   "fora": "Santos",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2025-08-24",
+   "casa": "Fortaleza",
+   "fora": "Mirassol",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2025-08-24",
+   "casa": "Juventude",
+   "fora": "Botafogo",
+   "gols_casa": 1,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2025-08-24",
+   "casa": "São Paulo",
+   "fora": "Atlético-MG",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2025-08-24",
+   "casa": "Vasco",
+   "fora": "Corinthians",
+   "gols_casa": 2,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2025-08-25",
+   "casa": "Flamengo",
+   "fora": "Vitória",
+   "gols_casa": 8,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2025-08-25",
+   "casa": "Palmeiras",
+   "fora": "Sport",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2025-08-30",
+   "casa": "Botafogo",
+   "fora": "Bragantino",
+   "gols_casa": 4,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2025-08-30",
+   "casa": "Ceará",
+   "fora": "Juventude",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2025-08-30",
+   "casa": "Cruzeiro",
+   "fora": "São Paulo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2025-08-31",
+   "casa": "Corinthians",
+   "fora": "Palmeiras",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2025-08-31",
+   "casa": "Flamengo",
+   "fora": "Grêmio",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2025-08-31",
+   "casa": "Internacional",
+   "fora": "Fortaleza",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2025-08-31",
+   "casa": "Mirassol",
+   "fora": "Bahia",
+   "gols_casa": 5,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2025-08-31",
+   "casa": "Santos",
+   "fora": "Fluminense",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2025-08-31",
+   "casa": "Sport",
+   "fora": "Vasco",
+   "gols_casa": 2,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2025-08-31",
+   "casa": "Vitória",
+   "fora": "Atlético-MG",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2025-09-13",
+   "casa": "Fluminense",
+   "fora": "Corinthians",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2025-09-13",
+   "casa": "Fortaleza",
+   "fora": "Vitória",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2025-09-13",
+   "casa": "Grêmio",
+   "fora": "Mirassol",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2025-09-13",
+   "casa": "Palmeiras",
+   "fora": "Internacional",
+   "gols_casa": 4,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2025-09-14",
+   "casa": "Atlético-MG",
+   "fora": "Santos",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2025-09-14",
+   "casa": "Bragantino",
+   "fora": "Sport",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2025-09-14",
+   "casa": "Juventude",
+   "fora": "Flamengo",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2025-09-14",
+   "casa": "São Paulo",
+   "fora": "Botafogo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2025-09-14",
+   "casa": "Vasco",
+   "fora": "Ceará",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2025-09-15",
+   "casa": "Bahia",
+   "fora": "Cruzeiro",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2025-09-20",
+   "casa": "Botafogo",
+   "fora": "Atlético-MG",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2025-09-20",
+   "casa": "Ceará",
+   "fora": "Bahia",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2025-09-20",
+   "casa": "Palmeiras",
+   "fora": "Fortaleza",
+   "gols_casa": 4,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2025-09-20",
+   "casa": "Vitória",
+   "fora": "Fluminense",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2025-09-21",
+   "casa": "Cruzeiro",
+   "fora": "Bragantino",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2025-09-21",
+   "casa": "Flamengo",
+   "fora": "Vasco",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2025-09-21",
+   "casa": "Internacional",
+   "fora": "Grêmio",
+   "gols_casa": 2,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2025-09-21",
+   "casa": "Mirassol",
+   "fora": "Juventude",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2025-09-21",
+   "casa": "Santos",
+   "fora": "São Paulo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2025-09-21",
+   "casa": "Sport",
+   "fora": "Corinthians",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2025-09-27",
+   "casa": "Atlético-MG",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2025-09-27",
+   "casa": "Fortaleza",
+   "fora": "Sport",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2025-09-27",
+   "casa": "Juventude",
+   "fora": "Internacional",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2025-09-27",
+   "casa": "Vasco",
+   "fora": "Cruzeiro",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2025-09-28",
+   "casa": "Bahia",
+   "fora": "Palmeiras",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2025-09-28",
+   "casa": "Bragantino",
+   "fora": "Santos",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2025-09-28",
+   "casa": "Corinthians",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2025-09-28",
+   "casa": "Fluminense",
+   "fora": "Botafogo",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2025-09-28",
+   "casa": "Grêmio",
+   "fora": "Vitória",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2025-09-29",
+   "casa": "São Paulo",
+   "fora": "Ceará",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2025-09-30",
+   "casa": "Atlético-MG",
+   "fora": "Juventude",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2025-10-01",
+   "casa": "Botafogo",
+   "fora": "Bahia",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2025-10-01",
+   "casa": "Internacional",
+   "fora": "Corinthians",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2025-10-01",
+   "casa": "Mirassol",
+   "fora": "Bragantino",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2025-10-01",
+   "casa": "Palmeiras",
+   "fora": "Vasco",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2025-10-01",
+   "casa": "Santos",
+   "fora": "Grêmio",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2025-10-01",
+   "casa": "Sport",
+   "fora": "Fluminense",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2025-10-02",
+   "casa": "Flamengo",
+   "fora": "Cruzeiro",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2025-10-02",
+   "casa": "Fortaleza",
+   "fora": "São Paulo",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2025-10-02",
+   "casa": "Vitória",
+   "fora": "Ceará",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2025-10-04",
+   "casa": "Bragantino",
+   "fora": "Grêmio",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2025-10-04",
+   "casa": "Corinthians",
+   "fora": "Mirassol",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2025-10-04",
+   "casa": "Fluminense",
+   "fora": "Atlético-MG",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2025-10-04",
+   "casa": "Internacional",
+   "fora": "Botafogo",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2025-10-05",
+   "casa": "Bahia",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2025-10-05",
+   "casa": "Ceará",
+   "fora": "Santos",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2025-10-05",
+   "casa": "Cruzeiro",
+   "fora": "Sport",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2025-10-05",
+   "casa": "Juventude",
+   "fora": "Fortaleza",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2025-10-05",
+   "casa": "São Paulo",
+   "fora": "Palmeiras",
+   "gols_casa": 2,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2025-10-05",
+   "casa": "Vasco",
+   "fora": "Vitória",
+   "gols_casa": 4,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2025-10-15",
+   "casa": "Atlético-MG",
+   "fora": "Cruzeiro",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2025-10-15",
+   "casa": "Botafogo",
+   "fora": "Flamengo",
+   "gols_casa": 0,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2025-10-15",
+   "casa": "Fortaleza",
+   "fora": "Vasco",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2025-10-15",
+   "casa": "Mirassol",
+   "fora": "Internacional",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2025-10-15",
+   "casa": "Palmeiras",
+   "fora": "Bragantino",
+   "gols_casa": 5,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2025-10-15",
+   "casa": "Santos",
+   "fora": "Corinthians",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2025-10-15",
+   "casa": "Sport",
+   "fora": "Ceará",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2025-10-16",
+   "casa": "Fluminense",
+   "fora": "Juventude",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2025-10-16",
+   "casa": "Grêmio",
+   "fora": "São Paulo",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2025-10-16",
+   "casa": "Vitória",
+   "fora": "Bahia",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 29,
+   "data": "2025-10-18",
+   "casa": "Corinthians",
+   "fora": "Atlético-MG",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 29,
+   "data": "2025-10-18",
+   "casa": "Cruzeiro",
+   "fora": "Fortaleza",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 29,
+   "data": "2025-10-19",
+   "casa": "Bahia",
+   "fora": "Grêmio",
+   "gols_casa": 4,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 29,
+   "data": "2025-10-19",
+   "casa": "Ceará",
+   "fora": "Botafogo",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 29,
+   "data": "2025-10-19",
+   "casa": "Flamengo",
+   "fora": "Palmeiras",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 29,
+   "data": "2025-10-19",
+   "casa": "Internacional",
+   "fora": "Sport",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 29,
+   "data": "2025-10-19",
+   "casa": "Mirassol",
+   "fora": "São Paulo",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 29,
+   "data": "2025-10-20",
+   "casa": "Juventude",
+   "fora": "Bragantino",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 29,
+   "data": "2025-10-20",
+   "casa": "Santos",
+   "fora": "Vitória",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 29,
+   "data": "2025-10-20",
+   "casa": "Vasco",
+   "fora": "Fluminense",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 30,
+   "data": "2025-10-25",
+   "casa": "Atlético-MG",
+   "fora": "Ceará",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 30,
+   "data": "2025-10-25",
+   "casa": "Fluminense",
+   "fora": "Internacional",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 30,
+   "data": "2025-10-25",
+   "casa": "Fortaleza",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 30,
+   "data": "2025-10-25",
+   "casa": "São Paulo",
+   "fora": "Bahia",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 30,
+   "data": "2025-10-25",
+   "casa": "Sport",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 30,
+   "data": "2025-10-25",
+   "casa": "Vitória",
+   "fora": "Corinthians",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 30,
+   "data": "2025-10-26",
+   "casa": "Botafogo",
+   "fora": "Santos",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 30,
+   "data": "2025-10-26",
+   "casa": "Bragantino",
+   "fora": "Vasco",
+   "gols_casa": 0,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 30,
+   "data": "2025-10-26",
+   "casa": "Grêmio",
+   "fora": "Juventude",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 30,
+   "data": "2025-10-26",
+   "casa": "Palmeiras",
+   "fora": "Cruzeiro",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 31,
+   "data": "2025-11-01",
+   "casa": "Cruzeiro",
+   "fora": "Vitória",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 31,
+   "data": "2025-11-01",
+   "casa": "Flamengo",
+   "fora": "Sport",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 31,
+   "data": "2025-11-01",
+   "casa": "Mirassol",
+   "fora": "Botafogo",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 31,
+   "data": "2025-11-01",
+   "casa": "Santos",
+   "fora": "Fortaleza",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 31,
+   "data": "2025-11-02",
+   "casa": "Bahia",
+   "fora": "Bragantino",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 31,
+   "data": "2025-11-02",
+   "casa": "Ceará",
+   "fora": "Fluminense",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 31,
+   "data": "2025-11-02",
+   "casa": "Corinthians",
+   "fora": "Grêmio",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 31,
+   "data": "2025-11-02",
+   "casa": "Internacional",
+   "fora": "Atlético-MG",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 31,
+   "data": "2025-11-02",
+   "casa": "Juventude",
+   "fora": "Palmeiras",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 31,
+   "data": "2025-11-02",
+   "casa": "Vasco",
+   "fora": "São Paulo",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 32,
+   "data": "2025-11-05",
+   "casa": "Atlético-MG",
+   "fora": "Bahia",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 32,
+   "data": "2025-11-05",
+   "casa": "Botafogo",
+   "fora": "Vasco",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 32,
+   "data": "2025-11-05",
+   "casa": "Bragantino",
+   "fora": "Corinthians",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 32,
+   "data": "2025-11-05",
+   "casa": "Grêmio",
+   "fora": "Cruzeiro",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 32,
+   "data": "2025-11-05",
+   "casa": "São Paulo",
+   "fora": "Flamengo",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 32,
+   "data": "2025-11-05",
+   "casa": "Sport",
+   "fora": "Juventude",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 32,
+   "data": "2025-11-05",
+   "casa": "Vitória",
+   "fora": "Internacional",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 32,
+   "data": "2025-11-06",
+   "casa": "Ceará",
+   "fora": "Fortaleza",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 32,
+   "data": "2025-11-06",
+   "casa": "Fluminense",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 32,
+   "data": "2025-11-06",
+   "casa": "Palmeiras",
+   "fora": "Santos",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 33,
+   "data": "2025-11-08",
+   "casa": "Internacional",
+   "fora": "Bahia",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 33,
+   "data": "2025-11-08",
+   "casa": "São Paulo",
+   "fora": "Bragantino",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 33,
+   "data": "2025-11-08",
+   "casa": "Sport",
+   "fora": "Atlético-MG",
+   "gols_casa": 2,
+   "gols_fora": 4,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 33,
+   "data": "2025-11-08",
+   "casa": "Vasco",
+   "fora": "Juventude",
+   "gols_casa": 1,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 33,
+   "data": "2025-11-09",
+   "casa": "Corinthians",
+   "fora": "Ceará",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 33,
+   "data": "2025-11-09",
+   "casa": "Cruzeiro",
+   "fora": "Fluminense",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 33,
+   "data": "2025-11-09",
+   "casa": "Flamengo",
+   "fora": "Santos",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 33,
+   "data": "2025-11-09",
+   "casa": "Fortaleza",
+   "fora": "Grêmio",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 33,
+   "data": "2025-11-09",
+   "casa": "Mirassol",
+   "fora": "Palmeiras",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 33,
+   "data": "2025-11-09",
+   "casa": "Vitória",
+   "fora": "Botafogo",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 34,
+   "data": "2025-11-18",
+   "casa": "Botafogo",
+   "fora": "Sport",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 34,
+   "data": "2025-11-19",
+   "casa": "Fluminense",
+   "fora": "Flamengo",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 34,
+   "data": "2025-11-19",
+   "casa": "Grêmio",
+   "fora": "Vasco",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 34,
+   "data": "2025-11-19",
+   "casa": "Santos",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 34,
+   "data": "2025-11-20",
+   "casa": "Bahia",
+   "fora": "Fortaleza",
+   "gols_casa": 2,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 34,
+   "data": "2025-11-20",
+   "casa": "Ceará",
+   "fora": "Internacional",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 34,
+   "data": "2025-11-20",
+   "casa": "Corinthians",
+   "fora": "São Paulo",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 34,
+   "data": "2025-11-20",
+   "casa": "Juventude",
+   "fora": "Cruzeiro",
+   "gols_casa": 3,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 34,
+   "data": "2025-12-03",
+   "casa": "Atlético-MG",
+   "fora": "Palmeiras",
+   "gols_casa": 0,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 34,
+   "data": "2025-12-03",
+   "casa": "Bragantino",
+   "fora": "Vitória",
+   "gols_casa": 4,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 35,
+   "data": "2025-11-22",
+   "casa": "Botafogo",
+   "fora": "Grêmio",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 35,
+   "data": "2025-11-22",
+   "casa": "Flamengo",
+   "fora": "Bragantino",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 35,
+   "data": "2025-11-22",
+   "casa": "Palmeiras",
+   "fora": "Fluminense",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 35,
+   "data": "2025-11-23",
+   "casa": "Bahia",
+   "fora": "Vasco",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 35,
+   "data": "2025-11-23",
+   "casa": "Cruzeiro",
+   "fora": "Corinthians",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 35,
+   "data": "2025-11-23",
+   "casa": "São Paulo",
+   "fora": "Juventude",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 35,
+   "data": "2025-11-23",
+   "casa": "Sport",
+   "fora": "Vitória",
+   "gols_casa": 1,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 35,
+   "data": "2025-11-24",
+   "casa": "Internacional",
+   "fora": "Santos",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 35,
+   "data": "2025-11-24",
+   "casa": "Mirassol",
+   "fora": "Ceará",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 35,
+   "data": "2025-11-30",
+   "casa": "Fortaleza",
+   "fora": "Atlético-MG",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 36,
+   "data": "2025-11-25",
+   "casa": "Atlético-MG",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 36,
+   "data": "2025-11-25",
+   "casa": "Grêmio",
+   "fora": "Palmeiras",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 36,
+   "data": "2025-11-26",
+   "casa": "Bragantino",
+   "fora": "Fortaleza",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 36,
+   "data": "2025-11-27",
+   "casa": "Fluminense",
+   "fora": "São Paulo",
+   "gols_casa": 6,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 36,
+   "data": "2025-11-28",
+   "casa": "Juventude",
+   "fora": "Bahia",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 36,
+   "data": "2025-11-28",
+   "casa": "Santos",
+   "fora": "Sport",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 36,
+   "data": "2025-11-28",
+   "casa": "Vasco",
+   "fora": "Internacional",
+   "gols_casa": 5,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 36,
+   "data": "2025-11-29",
+   "casa": "Ceará",
+   "fora": "Cruzeiro",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 36,
+   "data": "2025-11-29",
+   "casa": "Vitória",
+   "fora": "Mirassol",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 36,
+   "data": "2025-11-30",
+   "casa": "Corinthians",
+   "fora": "Botafogo",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 37,
+   "data": "2025-11-16",
+   "casa": "Bragantino",
+   "fora": "Atlético-MG",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 37,
+   "data": "2025-11-19",
+   "casa": "Palmeiras",
+   "fora": "Vitória",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 37,
+   "data": "2025-12-02",
+   "casa": "Grêmio",
+   "fora": "Fluminense",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 37,
+   "data": "2025-12-02",
+   "casa": "Vasco",
+   "fora": "Mirassol",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 37,
+   "data": "2025-12-03",
+   "casa": "Bahia",
+   "fora": "Sport",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 37,
+   "data": "2025-12-03",
+   "casa": "Flamengo",
+   "fora": "Ceará",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 37,
+   "data": "2025-12-03",
+   "casa": "Fortaleza",
+   "fora": "Corinthians",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 37,
+   "data": "2025-12-03",
+   "casa": "Juventude",
+   "fora": "Santos",
+   "gols_casa": 0,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 37,
+   "data": "2025-12-03",
+   "casa": "São Paulo",
+   "fora": "Internacional",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 37,
+   "data": "2025-12-04",
+   "casa": "Cruzeiro",
+   "fora": "Botafogo",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 38,
+   "data": "2025-12-06",
+   "casa": "Mirassol",
+   "fora": "Flamengo",
+   "gols_casa": 3,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 38,
+   "data": "2025-12-07",
+   "casa": "Atlético-MG",
+   "fora": "Vasco",
+   "gols_casa": 5,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 38,
+   "data": "2025-12-07",
+   "casa": "Botafogo",
+   "fora": "Fortaleza",
+   "gols_casa": 4,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 38,
+   "data": "2025-12-07",
+   "casa": "Ceará",
+   "fora": "Palmeiras",
+   "gols_casa": 1,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 38,
+   "data": "2025-12-07",
+   "casa": "Corinthians",
+   "fora": "Juventude",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 38,
+   "data": "2025-12-07",
+   "casa": "Fluminense",
+   "fora": "Bahia",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 38,
+   "data": "2025-12-07",
+   "casa": "Internacional",
+   "fora": "Bragantino",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 38,
+   "data": "2025-12-07",
+   "casa": "Santos",
+   "fora": "Cruzeiro",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 38,
+   "data": "2025-12-07",
+   "casa": "Sport",
+   "fora": "Grêmio",
+   "gols_casa": 0,
+   "gols_fora": 4,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 38,
+   "data": "2025-12-07",
+   "casa": "Vitória",
+   "fora": "São Paulo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "temporadas": [
+    { "ano": 2026, "arquivo": "serie-a-2026.json", "classificacao_final": "classificacao-final-2026-cbf.json" },
+    { "ano": 2025, "arquivo": "serie-a-2025.json", "classificacao_final": "classificacao-final-2025-cbf.json" }
+  ]
+}

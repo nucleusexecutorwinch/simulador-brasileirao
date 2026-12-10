@@ -1,0 +1,432 @@
+{
+ "ano": 2026,
+ "opcoes": {
+  "simulacoes": 10000,
+  "semente": 2026,
+  "peso": 10,
+  "mediaInicial": {
+   "casa": 1.5263157894736843,
+   "fora": 0.9973684210526316
+  }
+ },
+ "linhas": [
+  {
+   "rodada": 0,
+   "campeao": "Flamengo",
+   "chance_campeao": 5.24,
+   "favorito": "Bahia",
+   "brier_titulo": 0.04726273899999999,
+   "brier_z4": 0.15972344300000002,
+   "erro_medio_pontos": 10.449345,
+   "acertos_g4": 0,
+   "acertos_z4": 0
+  },
+  {
+   "rodada": 1,
+   "campeao": "Flamengo",
+   "chance_campeao": 1.91,
+   "favorito": "Botafogo",
+   "brier_titulo": 0.052941631999999995,
+   "brier_z4": 0.17821119700000004,
+   "erro_medio_pontos": 10.661155,
+   "acertos_g4": 0,
+   "acertos_z4": 1
+  },
+  {
+   "rodada": 2,
+   "campeao": "Flamengo",
+   "chance_campeao": 1.03,
+   "favorito": "Palmeiras",
+   "brier_titulo": 0.054260264000000016,
+   "brier_z4": 0.182265025,
+   "erro_medio_pontos": 11.45813,
+   "acertos_g4": 1,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 3,
+   "campeao": "Flamengo",
+   "chance_campeao": 2.44,
+   "favorito": "Palmeiras",
+   "brier_titulo": 0.05674596,
+   "brier_z4": 0.169422844,
+   "erro_medio_pontos": 10.294729999999998,
+   "acertos_g4": 2,
+   "acertos_z4": 1
+  },
+  {
+   "rodada": 4,
+   "campeao": "Flamengo",
+   "chance_campeao": 4.04,
+   "favorito": "Palmeiras",
+   "brier_titulo": 0.057310141999999974,
+   "brier_z4": 0.16384430700000002,
+   "erro_medio_pontos": 9.892435000000003,
+   "acertos_g4": 1,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 5,
+   "campeao": "Flamengo",
+   "chance_campeao": 7.11,
+   "favorito": "São Paulo",
+   "brier_titulo": 0.052881206,
+   "brier_z4": 0.12672284500000003,
+   "erro_medio_pontos": 8.79199,
+   "acertos_g4": 2,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 6,
+   "campeao": "Flamengo",
+   "chance_campeao": 16.24,
+   "favorito": "São Paulo",
+   "brier_titulo": 0.04575321,
+   "brier_z4": 0.10406151199999998,
+   "erro_medio_pontos": 8.864715,
+   "acertos_g4": 2,
+   "acertos_z4": 3
+  },
+  {
+   "rodada": 7,
+   "campeao": "Flamengo",
+   "chance_campeao": 26.94,
+   "favorito": "Flamengo",
+   "brier_titulo": 0.033206121000000005,
+   "brier_z4": 0.11446386100000001,
+   "erro_medio_pontos": 8.783835,
+   "acertos_g4": 2,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 8,
+   "campeao": "Flamengo",
+   "chance_campeao": 28.34,
+   "favorito": "Palmeiras",
+   "brier_titulo": 0.03494846800000001,
+   "brier_z4": 0.154384772,
+   "erro_medio_pontos": 8.62201,
+   "acertos_g4": 3,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 9,
+   "campeao": "Flamengo",
+   "chance_campeao": 10.2,
+   "favorito": "Palmeiras",
+   "brier_titulo": 0.054087013999999975,
+   "brier_z4": 0.11707553200000001,
+   "erro_medio_pontos": 7.392705000000001,
+   "acertos_g4": 2,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 10,
+   "campeao": "Flamengo",
+   "chance_campeao": 10.79,
+   "favorito": "Palmeiras",
+   "brier_titulo": 0.060383038999999986,
+   "brier_z4": 0.16159777200000003,
+   "erro_medio_pontos": 7.885224999999998,
+   "acertos_g4": 3,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 11,
+   "campeao": "Flamengo",
+   "chance_campeao": 21.67,
+   "favorito": "Palmeiras",
+   "brier_titulo": 0.047942701,
+   "brier_z4": 0.145876646,
+   "erro_medio_pontos": 7.374879999999999,
+   "acertos_g4": 2,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 12,
+   "campeao": "Flamengo",
+   "chance_campeao": 27.23,
+   "favorito": "Palmeiras",
+   "brier_titulo": 0.043731632,
+   "brier_z4": 0.11502703,
+   "erro_medio_pontos": 6.41766,
+   "acertos_g4": 3,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 13,
+   "campeao": "Flamengo",
+   "chance_campeao": 40.54,
+   "favorito": "Palmeiras",
+   "brier_titulo": 0.03225042800000001,
+   "brier_z4": 0.109924439,
+   "erro_medio_pontos": 6.055845000000001,
+   "acertos_g4": 3,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 14,
+   "campeao": "Flamengo",
+   "chance_campeao": 38.37,
+   "favorito": "Palmeiras",
+   "brier_titulo": 0.03400160900000001,
+   "brier_z4": 0.118229561,
+   "erro_medio_pontos": 5.798919999999999,
+   "acertos_g4": 3,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 15,
+   "campeao": "Flamengo",
+   "chance_campeao": 54.04,
+   "favorito": "Flamengo",
+   "brier_titulo": 0.019664033999999993,
+   "brier_z4": 0.114423876,
+   "erro_medio_pontos": 5.44921,
+   "acertos_g4": 3,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 16,
+   "campeao": "Flamengo",
+   "chance_campeao": 60.91,
+   "favorito": "Flamengo",
+   "brier_titulo": 0.013585994999999998,
+   "brier_z4": 0.14662322200000003,
+   "erro_medio_pontos": 6.129085000000001,
+   "acertos_g4": 3,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 17,
+   "campeao": "Flamengo",
+   "chance_campeao": 27.57,
+   "favorito": "Palmeiras",
+   "brier_titulo": 0.05011462899999998,
+   "brier_z4": 0.132931584,
+   "erro_medio_pontos": 6.620089999999999,
+   "acertos_g4": 3,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 18,
+   "campeao": "Flamengo",
+   "chance_campeao": 34.84,
+   "favorito": "Palmeiras",
+   "brier_titulo": 0.04099240700000001,
+   "brier_z4": 0.13464209300000002,
+   "erro_medio_pontos": 6.282555,
+   "acertos_g4": 3,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 19,
+   "campeao": "Flamengo",
+   "chance_campeao": 35.29,
+   "favorito": "Palmeiras",
+   "brier_titulo": 0.041290629999999995,
+   "brier_z4": 0.11913803200000002,
+   "erro_medio_pontos": 5.957654999999998,
+   "acertos_g4": 3,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 20,
+   "campeao": "Flamengo",
+   "chance_campeao": 40.81,
+   "favorito": "Palmeiras",
+   "brier_titulo": 0.033587447000000006,
+   "brier_z4": 0.127346876,
+   "erro_medio_pontos": 6.361065000000001,
+   "acertos_g4": 3,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 21,
+   "campeao": "Flamengo",
+   "chance_campeao": 24.62,
+   "favorito": "Palmeiras",
+   "brier_titulo": 0.055766933999999976,
+   "brier_z4": 0.10867069200000001,
+   "erro_medio_pontos": 5.623970000000002,
+   "acertos_g4": 3,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 22,
+   "campeao": "Flamengo",
+   "chance_campeao": 34.45,
+   "favorito": "Palmeiras",
+   "brier_titulo": 0.04128526100000002,
+   "brier_z4": 0.11462631099999998,
+   "erro_medio_pontos": 5.76966,
+   "acertos_g4": 3,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 23,
+   "campeao": "Flamengo",
+   "chance_campeao": 57.13,
+   "favorito": "Flamengo",
+   "brier_titulo": 0.017679902999999997,
+   "brier_z4": 0.123143955,
+   "erro_medio_pontos": 5.367984999999999,
+   "acertos_g4": 3,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 24,
+   "campeao": "Flamengo",
+   "chance_campeao": 38.1,
+   "favorito": "Palmeiras",
+   "brier_titulo": 0.036075943000000006,
+   "brier_z4": 0.12254263000000001,
+   "erro_medio_pontos": 5.401505000000001,
+   "acertos_g4": 3,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 25,
+   "campeao": "Flamengo",
+   "chance_campeao": 50.45,
+   "favorito": "Flamengo",
+   "brier_titulo": 0.023497771999999997,
+   "brier_z4": 0.10178573299999998,
+   "erro_medio_pontos": 4.6010599999999995,
+   "acertos_g4": 3,
+   "acertos_z4": 3
+  },
+  {
+   "rodada": 26,
+   "campeao": "Flamengo",
+   "chance_campeao": 64.25,
+   "favorito": "Flamengo",
+   "brier_titulo": 0.012482232999999999,
+   "brier_z4": 0.083983923,
+   "erro_medio_pontos": 3.7448349999999992,
+   "acertos_g4": 3,
+   "acertos_z4": 3
+  },
+  {
+   "rodada": 27,
+   "campeao": "Flamengo",
+   "chance_campeao": 62,
+   "favorito": "Flamengo",
+   "brier_titulo": 0.014330495000000002,
+   "brier_z4": 0.09633746999999998,
+   "erro_medio_pontos": 3.814809999999999,
+   "acertos_g4": 3,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 28,
+   "campeao": "Flamengo",
+   "chance_campeao": 72,
+   "favorito": "Flamengo",
+   "brier_titulo": 0.007737582999999999,
+   "brier_z4": 0.080968397,
+   "erro_medio_pontos": 3.0396549999999998,
+   "acertos_g4": 3,
+   "acertos_z4": 3
+  },
+  {
+   "rodada": 29,
+   "campeao": "Flamengo",
+   "chance_campeao": 60.6,
+   "favorito": "Flamengo",
+   "brier_titulo": 0.015413868000000002,
+   "brier_z4": 0.089002862,
+   "erro_medio_pontos": 2.9761949999999997,
+   "acertos_g4": 3,
+   "acertos_z4": 3
+  },
+  {
+   "rodada": 30,
+   "campeao": "Flamengo",
+   "chance_campeao": 60.22,
+   "favorito": "Flamengo",
+   "brier_titulo": 0.015796687000000004,
+   "brier_z4": 0.097031125,
+   "erro_medio_pontos": 3.2618449999999997,
+   "acertos_g4": 3,
+   "acertos_z4": 3
+  },
+  {
+   "rodada": 31,
+   "campeao": "Flamengo",
+   "chance_campeao": 62.28,
+   "favorito": "Flamengo",
+   "brier_titulo": 0.014227983999999999,
+   "brier_z4": 0.09892730799999999,
+   "erro_medio_pontos": 3.1994100000000003,
+   "acertos_g4": 3,
+   "acertos_z4": 3
+  },
+  {
+   "rodada": 32,
+   "campeao": "Flamengo",
+   "chance_campeao": 61.31,
+   "favorito": "Flamengo",
+   "brier_titulo": 0.014969161,
+   "brier_z4": 0.10588107399999999,
+   "erro_medio_pontos": 3.1484300000000003,
+   "acertos_g4": 3,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 33,
+   "campeao": "Flamengo",
+   "chance_campeao": 80.3,
+   "favorito": "Flamengo",
+   "brier_titulo": 0.003880900000000001,
+   "brier_z4": 0.078780798,
+   "erro_medio_pontos": 2.39523,
+   "acertos_g4": 3,
+   "acertos_z4": 3
+  },
+  {
+   "rodada": 34,
+   "campeao": "Flamengo",
+   "chance_campeao": 82.15,
+   "favorito": "Flamengo",
+   "brier_titulo": 0.003186225,
+   "brier_z4": 0.10416457399999998,
+   "erro_medio_pontos": 2.362785,
+   "acertos_g4": 4,
+   "acertos_z4": 2
+  },
+  {
+   "rodada": 35,
+   "campeao": "Flamengo",
+   "chance_campeao": 98.29,
+   "favorito": "Flamengo",
+   "brier_titulo": 0.000029240999999999817,
+   "brier_z4": 0.087933713,
+   "erro_medio_pontos": 2.1238199999999994,
+   "acertos_g4": 4,
+   "acertos_z4": 3
+  },
+  {
+   "rodada": 36,
+   "campeao": "Flamengo",
+   "chance_campeao": 100,
+   "favorito": "Flamengo",
+   "brier_titulo": 0,
+   "brier_z4": 0.062175617,
+   "erro_medio_pontos": 2.162885,
+   "acertos_g4": 4,
+   "acertos_z4": 3
+  },
+  {
+   "rodada": 37,
+   "campeao": "Flamengo",
+   "chance_campeao": 100,
+   "favorito": "Flamengo",
+   "brier_titulo": 0,
+   "brier_z4": 0.037941537,
+   "erro_medio_pontos": 1.0706049999999991,
+   "acertos_g4": 4,
+   "acertos_z4": 3
+  }
+ ]
+}

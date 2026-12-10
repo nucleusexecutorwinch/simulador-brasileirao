@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulador Brasileirão: chances de título e Z4 a partir de qualquer rodada</title>
+<meta name="description" content="Simulador Brasileirão com Monte Carlo e Poisson: escolha a rodada da Série A e veja as chances de título, G4 e Z4 contra a classificação final real.">
+<link rel="canonical" href="https://nucleusexecutorwinch.github.io/simulador-brasileirao/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Simulador Brasileirão: chances de título e Z4 a partir de qualquer rodada">
+<meta property="og:description" content="10.000 temporadas sorteadas a partir da rodada que você escolher, com o resultado real ao lado.">
+<meta property="og:url" content="https://nucleusexecutorwinch.github.io/simulador-brasileirao/">
+<meta property="og:image" content="https://nucleusexecutorwinch.github.io/simulador-brasileirao/assets/banner.webp">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Simulador Brasileirão",
+  "applicationCategory": "SportsApplication",
+  "operatingSystem": "Navegador",
+  "inLanguage": "pt-BR",
+  "url": "https://nucleusexecutorwinch.github.io/simulador-brasileirao/",
+  "description": "Simulação Monte Carlo com Poisson da Série A do Campeonato Brasileiro a partir de qualquer rodada, com comparação contra a classificação final.",
+  "license": "https://opensource.org/licenses/MIT",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+}
+</script>
+<style>
+  :root { --fundo: #0F3D2E; --fundo2: #0b2f23; --linha: #1d5a45; --texto: #ffffff; --suave: #c9dcd4; --destaque: #FFD400; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fundo); color: var(--texto); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 28px 16px 48px; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 8px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  p { color: var(--suave); margin: 0 0 12px; }
+  a { color: var(--destaque); }
+  form { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; background: var(--fundo2); border: 1px solid var(--linha); border-radius: 8px; padding: 16px; margin: 20px 0; }
+  label { display: flex; flex-direction: column; gap: 4px; font-size: .85rem; color: var(--suave); }
+  .larga { grid-column: 1 / -1; }
+  select, input { font: inherit; color: var(--texto); background: var(--fundo); border: 1px solid var(--linha); border-radius: 6px; padding: 6px 8px; }
+  input[type=range] { padding: 0; accent-color: var(--destaque); }
+  button { font: inherit; font-weight: 600; color: #10231b; background: var(--destaque); border: 0; border-radius: 6px; padding: 8px 14px; cursor: pointer; align-self: end; }
+  button:disabled { opacity: .6; cursor: wait; }
+  #resumo { color: var(--texto); min-height: 1.5em; }
+  .tabela { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: .92rem; }
+  th, td { padding: 6px 8px; border-bottom: 1px solid var(--linha); text-align: right; white-space: nowrap; }
+  th { color: var(--suave); font-weight: 500; position: sticky; top: 0; background: var(--fundo); }
+  td:nth-child(2), th:nth-child(2) { text-align: left; }
+  td.forte { color: var(--destaque); font-weight: 600; }
+  tr.z4 td:nth-child(2) { border-left: 3px solid #ffffff55; }
+  svg { width: 100%; height: auto; background: var(--fundo2); border: 1px solid var(--linha); border-radius: 8px; }
+  footer { margin-top: 40px; font-size: .85rem; color: var(--suave); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Simulador Brasileirão: chances de título, G4 e Z4 a partir de qualquer rodada</h1>
+  <p>Escolha a temporada e a rodada. O simulador usa só os jogos disputados até ali, sorteia o resto do campeonato milhares de vezes pela distribuição de Poisson e mostra quantas vezes cada clube terminou campeão, no G4 ou no Z4. Com a temporada encerrada, a última coluna traz a classificação final real para comparar.</p>
+
+  <form id="form">
+    <label>Temporada <select id="ano"></select></label>
+    <label>Simulações
+      <select id="n"><option value="1000">1.000</option><option value="10000" selected>10.000</option><option value="50000">50.000</option></select>
+    </label>
+    <label>Semente <input id="semente" type="number" value="2026"></label>
+    <label>Peso da média (jogos) <input id="peso" type="number" min="0" max="60" value="10"></label>
+    <label class="larga">Prognóstico após a rodada <strong id="rodadaTxt">19</strong>
+      <input id="rodada" type="range" min="0" max="38" value="19">
+    </label>
+    <button id="rodar" type="submit">Simular</button>
+  </form>
+
+  <p id="resumo" aria-live="polite"></p>
+  <div class="tabela"><table id="tabela"></table></div>
+
+  <h2 id="tituloGrafico">Chance dada ao campeão real, rodada a rodada</h2>
+  <p id="legendaGrafico">Cada ponto é um prognóstico feito com os jogos disputados até aquela rodada (10.000 simulações, semente 2026, peso 10).</p>
+  <svg id="grafico" viewBox="0 0 760 220" role="img" aria-labelledby="tituloGrafico"></svg>
+
+  <footer>
+    Placares: <a href="https://github.com/openfootball/football.json">openfootball/football.json</a> (CC0) e súmulas da
+    <a href="https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026">CBF</a>.
+    Código MIT no <a href="https://github.com/nucleusexecutorwinch/simulador-brasileirao">GitHub</a>.
+    Prognóstico da Série A 2027 antes da 1ª rodada: <a href="https://nucleusexecutorwinch.github.io/api-futebol-gratis/simulador-brasileirao/?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=nucleusexecutorwinch">simulador do Brasileirão 2027</a>.
+  </footer>
+</main>
+
+<script type="module">
+import { simular, avaliar, mediaDaTemporada, ultimaRodadaCompleta, classificacao, jogosAteRodada } from './sim.js';
+
+const $ = (id) => document.getElementById(id);
+const fmt = (x, d = 1) => x.toLocaleString('pt-BR', { minimumFractionDigits: d, maximumFractionDigits: d });
+const cache = new Map();
+const json = async (p) => { if (!cache.has(p)) cache.set(p, fetch(p).then((r) => { if (!r.ok) throw new Error(p); return r.json(); })); return cache.get(p); };
+
+const lista = (await json('data/temporadas.json')).temporadas;
+for (const t of lista) $('ano').add(new Option(`Série A ${t.ano}`, t.ano));
+
+async function carregar(ano) {
+  const item = lista.find((t) => t.ano === ano);
+  const temporada = await json(`data/${item.arquivo}`);
+  const ant = lista.find((t) => t.ano === ano - 1);
+  const mediaInicial = ant ? mediaDaTemporada(await json(`data/${ant.arquivo}`)) : undefined;
+  const final = item.classificacao_final ? (await json(`data/${item.classificacao_final}`)).classificacao : undefined;
+  return { temporada, mediaInicial, final };
+}
+
+async function ajustarRodadas() {
+  const { temporada } = await carregar(Number($('ano').value));
+  const max = ultimaRodadaCompleta(temporada);
+  $('rodada').max = max;
+  // Temporada em andamento abre na última rodada completa; encerrada, no meio do campeonato.
+  if (max < temporada.rodadas || Number($('rodada').value) > max) $('rodada').value = max;
+  $('rodadaTxt').textContent = $('rodada').value;
+  desenharGrafico(Number($('ano').value));
+}
+
+async function rodar(e) {
+  e?.preventDefault();
+  $('rodar').disabled = true;
+  $('resumo').textContent = 'Simulando…';
+  await new Promise((r) => setTimeout(r, 20));
+  const ano = Number($('ano').value);
+  const rodada = Number($('rodada').value);
+  const { temporada, mediaInicial, final } = await carregar(ano);
+  const r = simular(temporada, rodada, {
+    simulacoes: Number($('n').value), semente: Number($('semente').value), peso: Number($('peso').value), mediaInicial,
+  });
+  const agora = classificacao(temporada.clubes, jogosAteRodada(temporada, rodada));
+  const posAgora = new Map(agora.map((l) => [l.time, l.pos]));
+  const real = final ? new Map(final.map((l) => [l.time, l])) : null;
+  const n = temporada.clubes.length;
+
+  let html = '<thead><tr><th>Pos. agora</th><th>Clube</th><th>Pts agora</th><th>Pts médios</th><th>Título %</th><th>G4 %</th><th>Z4 %</th>'
+    + (real ? '<th>Final real</th>' : '') + '</tr></thead><tbody>';
+  for (const l of r.linhas) {
+    const f = real?.get(l.time);
+    html += `<tr class="${f && f.pos > n - 4 ? 'z4' : ''}"><td>${rodada ? posAgora.get(l.time) + 'º' : '-'}</td><td>${l.time}</td><td>${l.pontos_agora}</td><td>${fmt(l.pontos_medios)}</td>`
+      + `<td class="${l.titulo >= 50 ? 'forte' : ''}">${fmt(l.titulo)}</td><td>${fmt(l.g4)}</td><td>${fmt(l.z4)}</td>`
+      + (real ? `<td>${f.pos}º, ${f.P} pts</td>` : '') + '</tr>';
+  }
+  $('tabela').innerHTML = `${html}</tbody>`;
+
+  let txt = `Série A ${ano} após a rodada ${rodada}: ${r.jogos_restantes} jogos sorteados ${r.simulacoes.toLocaleString('pt-BR')} vezes.`;
+  if (final && rodada < temporada.rodadas) {
+    const a = avaliar(r, final);
+    txt += ` O campeão real, ${a.campeao}, aparecia com ${fmt(a.chance_campeao)}% de chance. O modelo acertou ${a.acertos_g4} dos 4 do G4 e ${a.acertos_z4} dos 4 rebaixados.`;
+  }
+  if (rodada === 0) txt += ' Antes da 1ª rodada todos os clubes começam com a mesma força.';
+  $('resumo').textContent = txt;
+  $('rodar').disabled = false;
+}
+
+async function desenharGrafico(ano) {
+  const svg = $('grafico');
+  let dados;
+  try { dados = await json(`resultados/backtest-${ano}.json`); } catch { svg.style.display = 'none'; $('legendaGrafico').textContent = 'Ainda não há backtest salvo para esta temporada.'; return; }
+  svg.style.display = '';
+  const L = dados.linhas; const W = 760; const H = 220; const m = { l: 40, r: 12, t: 12, b: 28 };
+  const x = (i) => m.l + (i / 38) * (W - m.l - m.r);
+  const y = (p) => H - m.b - (p / 100) * (H - m.t - m.b);
+  let s = '';
+  for (const p of [0, 25, 50, 75, 100]) s += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(p)}" y2="${y(p)}" stroke="#1d5a45"/><text x="${m.l - 6}" y="${y(p) + 4}" fill="#c9dcd4" font-size="11" text-anchor="end">${p}%</text>`;
+  for (const r of [0, 10, 19, 28, 38]) s += `<text x="${x(r)}" y="${H - 8}" fill="#c9dcd4" font-size="11" text-anchor="middle">${r}</text>`;
+  s += `<polyline fill="none" stroke="#FFD400" stroke-width="2.5" points="${L.map((a) => `${x(a.rodada)},${y(a.chance_campeao)}`).join(' ')}"/>`;
+  s += L.map((a) => `<circle cx="${x(a.rodada)}" cy="${y(a.chance_campeao)}" r="2.5" fill="#FFD400"><title>Rodada ${a.rodada}: ${fmt(a.chance_campeao)}% para ${a.campeao}</title></circle>`).join('');
+  svg.innerHTML = s;
+  $('legendaGrafico').textContent = `Chance que o modelo dava ao ${L[0].campeao}, campeão de ${ano}, após cada rodada (10.000 simulações, semente 2026, peso 10).`;
+}
+
+$('rodada').addEventListener('input', () => { $('rodadaTxt').textContent = $('rodada').value; });
+$('ano').addEventListener('change', async () => { await ajustarRodadas(); rodar(); });
+$('form').addEventListener('submit', rodar);
+await ajustarRodadas();
+rodar();
+</script>
+</body>
+</html>

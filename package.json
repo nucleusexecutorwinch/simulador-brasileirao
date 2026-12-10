@@ -1,0 +1,14 @@
+{
+  "name": "simulador-brasileirao",
+  "version": "1.0.0",
+  "description": "Simulador Brasileirão: Monte Carlo com Poisson a partir de qualquer rodada da Série A",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "simular": "node cli.mjs simular",
+    "backtest": "node cli.mjs backtest",
+    "atualizar": "node scripts/atualizar.mjs"
+  }
+}

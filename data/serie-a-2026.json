@@ -1,0 +1,3557 @@
+{
+ "temporada": 2026,
+ "competicao": "Campeonato Brasileiro Série A",
+ "clubes": [
+  "Athletico-PR",
+  "Atlético-MG",
+  "Bahia",
+  "Botafogo",
+  "Bragantino",
+  "Chapecoense",
+  "Corinthians",
+  "Coritiba",
+  "Cruzeiro",
+  "Flamengo",
+  "Fluminense",
+  "Grêmio",
+  "Internacional",
+  "Mirassol",
+  "Palmeiras",
+  "Remo",
+  "Santos",
+  "São Paulo",
+  "Vasco",
+  "Vitória"
+ ],
+ "jogos_por_rodada": 10,
+ "rodadas": 38,
+ "fontes": {
+  "openfootball": "https://github.com/openfootball/football.json (2026/br.1.json, CC0-1.0)",
+  "cbf": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026 (placares das súmulas oficiais)"
+ },
+ "jogos": [
+  {
+   "rodada": 1,
+   "data": "2026-01-28",
+   "casa": "Atlético-MG",
+   "fora": "Palmeiras",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2026-01-28",
+   "casa": "Chapecoense",
+   "fora": "Santos",
+   "gols_casa": 4,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2026-01-28",
+   "casa": "Corinthians",
+   "fora": "Bahia",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2026-01-28",
+   "casa": "Coritiba",
+   "fora": "Bragantino",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2026-01-28",
+   "casa": "Fluminense",
+   "fora": "Grêmio",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2026-01-28",
+   "casa": "Internacional",
+   "fora": "Athletico-PR",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2026-01-28",
+   "casa": "São Paulo",
+   "fora": "Flamengo",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2026-01-28",
+   "casa": "Vitória",
+   "fora": "Remo",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2026-01-29",
+   "casa": "Botafogo",
+   "fora": "Cruzeiro",
+   "gols_casa": 4,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 1,
+   "data": "2026-01-29",
+   "casa": "Mirassol",
+   "fora": "Vasco",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2026-02-04",
+   "casa": "Bragantino",
+   "fora": "Atlético-MG",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2026-02-04",
+   "casa": "Flamengo",
+   "fora": "Internacional",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2026-02-04",
+   "casa": "Grêmio",
+   "fora": "Botafogo",
+   "gols_casa": 5,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2026-02-04",
+   "casa": "Palmeiras",
+   "fora": "Vitória",
+   "gols_casa": 5,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2026-02-04",
+   "casa": "Remo",
+   "fora": "Mirassol",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2026-02-04",
+   "casa": "Santos",
+   "fora": "São Paulo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2026-02-05",
+   "casa": "Bahia",
+   "fora": "Fluminense",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2026-02-05",
+   "casa": "Cruzeiro",
+   "fora": "Coritiba",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2026-02-05",
+   "casa": "Vasco",
+   "fora": "Chapecoense",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 2,
+   "data": "2026-02-19",
+   "casa": "Athletico-PR",
+   "fora": "Corinthians",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2026-02-10",
+   "casa": "Vitória",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2026-02-11",
+   "casa": "Atlético-MG",
+   "fora": "Remo",
+   "gols_casa": 3,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2026-02-11",
+   "casa": "Chapecoense",
+   "fora": "Coritiba",
+   "gols_casa": 3,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2026-02-11",
+   "casa": "Mirassol",
+   "fora": "Cruzeiro",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2026-02-11",
+   "casa": "São Paulo",
+   "fora": "Grêmio",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2026-02-11",
+   "casa": "Vasco",
+   "fora": "Bahia",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2026-02-12",
+   "casa": "Athletico-PR",
+   "fora": "Santos",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2026-02-12",
+   "casa": "Corinthians",
+   "fora": "Bragantino",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2026-02-12",
+   "casa": "Fluminense",
+   "fora": "Botafogo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 3,
+   "data": "2026-02-12",
+   "casa": "Internacional",
+   "fora": "Palmeiras",
+   "gols_casa": 1,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2026-02-25",
+   "casa": "Bragantino",
+   "fora": "Athletico-PR",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2026-02-25",
+   "casa": "Coritiba",
+   "fora": "São Paulo",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2026-02-25",
+   "casa": "Cruzeiro",
+   "fora": "Corinthians",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2026-02-25",
+   "casa": "Grêmio",
+   "fora": "Atlético-MG",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2026-02-25",
+   "casa": "Palmeiras",
+   "fora": "Fluminense",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2026-02-25",
+   "casa": "Remo",
+   "fora": "Internacional",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2026-02-26",
+   "casa": "Santos",
+   "fora": "Vasco",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2026-07-17",
+   "casa": "Bahia",
+   "fora": "Chapecoense",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2026-07-23",
+   "casa": "Botafogo",
+   "fora": "Vitória",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 4,
+   "data": "2026-09-02",
+   "casa": "Flamengo",
+   "fora": "Mirassol",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2026-03-10",
+   "casa": "Mirassol",
+   "fora": "Santos",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2026-03-11",
+   "casa": "Atlético-MG",
+   "fora": "Internacional",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2026-03-11",
+   "casa": "Bahia",
+   "fora": "Vitória",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2026-03-11",
+   "casa": "Corinthians",
+   "fora": "Coritiba",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2026-03-11",
+   "casa": "Flamengo",
+   "fora": "Cruzeiro",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2026-03-12",
+   "casa": "Grêmio",
+   "fora": "Bragantino",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2026-03-12",
+   "casa": "Remo",
+   "fora": "Fluminense",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2026-03-12",
+   "casa": "São Paulo",
+   "fora": "Chapecoense",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2026-03-12",
+   "casa": "Vasco",
+   "fora": "Palmeiras",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 5,
+   "data": "2026-03-29",
+   "casa": "Athletico-PR",
+   "fora": "Botafogo",
+   "gols_casa": 4,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2026-03-14",
+   "casa": "Botafogo",
+   "fora": "Flamengo",
+   "gols_casa": 0,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2026-03-14",
+   "casa": "Vitória",
+   "fora": "Atlético-MG",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2026-03-15",
+   "casa": "Bragantino",
+   "fora": "São Paulo",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2026-03-15",
+   "casa": "Coritiba",
+   "fora": "Remo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2026-03-15",
+   "casa": "Cruzeiro",
+   "fora": "Vasco",
+   "gols_casa": 3,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2026-03-15",
+   "casa": "Fluminense",
+   "fora": "Athletico-PR",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2026-03-15",
+   "casa": "Internacional",
+   "fora": "Bahia",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2026-03-15",
+   "casa": "Palmeiras",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2026-03-15",
+   "casa": "Santos",
+   "fora": "Corinthians",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 6,
+   "data": "2026-03-16",
+   "casa": "Chapecoense",
+   "fora": "Grêmio",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2026-03-18",
+   "casa": "Athletico-PR",
+   "fora": "Cruzeiro",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2026-03-18",
+   "casa": "Atlético-MG",
+   "fora": "São Paulo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2026-03-18",
+   "casa": "Bahia",
+   "fora": "Bragantino",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2026-03-18",
+   "casa": "Mirassol",
+   "fora": "Coritiba",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2026-03-18",
+   "casa": "Palmeiras",
+   "fora": "Botafogo",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2026-03-18",
+   "casa": "Santos",
+   "fora": "Internacional",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2026-03-18",
+   "casa": "Vasco",
+   "fora": "Fluminense",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2026-03-19",
+   "casa": "Chapecoense",
+   "fora": "Corinthians",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2026-03-19",
+   "casa": "Flamengo",
+   "fora": "Remo",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 7,
+   "data": "2026-03-19",
+   "casa": "Grêmio",
+   "fora": "Vitória",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2026-03-21",
+   "casa": "Bragantino",
+   "fora": "Botafogo",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2026-03-21",
+   "casa": "Fluminense",
+   "fora": "Atlético-MG",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2026-03-21",
+   "casa": "São Paulo",
+   "fora": "Palmeiras",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2026-03-22",
+   "casa": "Athletico-PR",
+   "fora": "Coritiba",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2026-03-22",
+   "casa": "Corinthians",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2026-03-22",
+   "casa": "Cruzeiro",
+   "fora": "Santos",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2026-03-22",
+   "casa": "Internacional",
+   "fora": "Chapecoense",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2026-03-22",
+   "casa": "Remo",
+   "fora": "Bahia",
+   "gols_casa": 4,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2026-03-22",
+   "casa": "Vasco",
+   "fora": "Grêmio",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 8,
+   "data": "2026-03-22",
+   "casa": "Vitória",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2026-04-01",
+   "casa": "Bahia",
+   "fora": "Athletico-PR",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2026-04-01",
+   "casa": "Botafogo",
+   "fora": "Mirassol",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2026-04-01",
+   "casa": "Coritiba",
+   "fora": "Vasco",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2026-04-01",
+   "casa": "Cruzeiro",
+   "fora": "Vitória",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2026-04-01",
+   "casa": "Fluminense",
+   "fora": "Corinthians",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2026-04-01",
+   "casa": "Internacional",
+   "fora": "São Paulo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2026-04-02",
+   "casa": "Bragantino",
+   "fora": "Flamengo",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2026-04-02",
+   "casa": "Chapecoense",
+   "fora": "Atlético-MG",
+   "gols_casa": 0,
+   "gols_fora": 4,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2026-04-02",
+   "casa": "Palmeiras",
+   "fora": "Grêmio",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 9,
+   "data": "2026-04-02",
+   "casa": "Santos",
+   "fora": "Remo",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2026-04-04",
+   "casa": "Coritiba",
+   "fora": "Fluminense",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2026-04-04",
+   "casa": "São Paulo",
+   "fora": "Cruzeiro",
+   "gols_casa": 4,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2026-04-04",
+   "casa": "Vasco",
+   "fora": "Botafogo",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2026-04-05",
+   "casa": "Atlético-MG",
+   "fora": "Athletico-PR",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2026-04-05",
+   "casa": "Bahia",
+   "fora": "Palmeiras",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2026-04-05",
+   "casa": "Chapecoense",
+   "fora": "Vitória",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2026-04-05",
+   "casa": "Corinthians",
+   "fora": "Internacional",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2026-04-05",
+   "casa": "Flamengo",
+   "fora": "Santos",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2026-04-05",
+   "casa": "Grêmio",
+   "fora": "Remo",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 10,
+   "data": "2026-04-05",
+   "casa": "Mirassol",
+   "fora": "Bragantino",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2026-04-11",
+   "casa": "Internacional",
+   "fora": "Grêmio",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2026-04-11",
+   "casa": "Mirassol",
+   "fora": "Bahia",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2026-04-11",
+   "casa": "Remo",
+   "fora": "Vasco",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2026-04-11",
+   "casa": "Santos",
+   "fora": "Atlético-MG",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2026-04-11",
+   "casa": "Vitória",
+   "fora": "São Paulo",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2026-04-12",
+   "casa": "Athletico-PR",
+   "fora": "Chapecoense",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2026-04-12",
+   "casa": "Botafogo",
+   "fora": "Coritiba",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2026-04-12",
+   "casa": "Corinthians",
+   "fora": "Palmeiras",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2026-04-12",
+   "casa": "Cruzeiro",
+   "fora": "Bragantino",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 11,
+   "data": "2026-04-12",
+   "casa": "Fluminense",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2026-04-18",
+   "casa": "Chapecoense",
+   "fora": "Botafogo",
+   "gols_casa": 1,
+   "gols_fora": 4,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2026-04-18",
+   "casa": "Cruzeiro",
+   "fora": "Grêmio",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2026-04-18",
+   "casa": "Vasco",
+   "fora": "São Paulo",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2026-04-18",
+   "casa": "Vitória",
+   "fora": "Corinthians",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2026-04-19",
+   "casa": "Bragantino",
+   "fora": "Remo",
+   "gols_casa": 4,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2026-04-19",
+   "casa": "Coritiba",
+   "fora": "Atlético-MG",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2026-04-19",
+   "casa": "Flamengo",
+   "fora": "Bahia",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2026-04-19",
+   "casa": "Internacional",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2026-04-19",
+   "casa": "Palmeiras",
+   "fora": "Athletico-PR",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 12,
+   "data": "2026-04-19",
+   "casa": "Santos",
+   "fora": "Fluminense",
+   "gols_casa": 2,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2026-04-25",
+   "casa": "Bahia",
+   "fora": "Santos",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2026-04-25",
+   "casa": "Botafogo",
+   "fora": "Internacional",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2026-04-25",
+   "casa": "Remo",
+   "fora": "Cruzeiro",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2026-04-25",
+   "casa": "São Paulo",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2026-04-26",
+   "casa": "Athletico-PR",
+   "fora": "Vitória",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2026-04-26",
+   "casa": "Atlético-MG",
+   "fora": "Flamengo",
+   "gols_casa": 0,
+   "gols_fora": 4,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2026-04-26",
+   "casa": "Bragantino",
+   "fora": "Palmeiras",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2026-04-26",
+   "casa": "Corinthians",
+   "fora": "Vasco",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2026-04-26",
+   "casa": "Fluminense",
+   "fora": "Chapecoense",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 13,
+   "data": "2026-04-26",
+   "casa": "Grêmio",
+   "fora": "Coritiba",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2026-05-02",
+   "casa": "Athletico-PR",
+   "fora": "Grêmio",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2026-05-02",
+   "casa": "Botafogo",
+   "fora": "Remo",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2026-05-02",
+   "casa": "Cruzeiro",
+   "fora": "Atlético-MG",
+   "gols_casa": 1,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2026-05-02",
+   "casa": "Palmeiras",
+   "fora": "Santos",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2026-05-02",
+   "casa": "Vitória",
+   "fora": "Coritiba",
+   "gols_casa": 4,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2026-05-03",
+   "casa": "Chapecoense",
+   "fora": "Bragantino",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2026-05-03",
+   "casa": "Flamengo",
+   "fora": "Vasco",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2026-05-03",
+   "casa": "Internacional",
+   "fora": "Fluminense",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2026-05-03",
+   "casa": "Mirassol",
+   "fora": "Corinthians",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 14,
+   "data": "2026-05-03",
+   "casa": "São Paulo",
+   "fora": "Bahia",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2026-05-09",
+   "casa": "Bahia",
+   "fora": "Cruzeiro",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2026-05-09",
+   "casa": "Coritiba",
+   "fora": "Internacional",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2026-05-09",
+   "casa": "Fluminense",
+   "fora": "Vitória",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2026-05-10",
+   "casa": "Atlético-MG",
+   "fora": "Botafogo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2026-05-10",
+   "casa": "Corinthians",
+   "fora": "São Paulo",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2026-05-10",
+   "casa": "Grêmio",
+   "fora": "Flamengo",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2026-05-10",
+   "casa": "Mirassol",
+   "fora": "Chapecoense",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2026-05-10",
+   "casa": "Remo",
+   "fora": "Palmeiras",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2026-05-10",
+   "casa": "Santos",
+   "fora": "Bragantino",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 15,
+   "data": "2026-05-10",
+   "casa": "Vasco",
+   "fora": "Athletico-PR",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2026-05-16",
+   "casa": "Atlético-MG",
+   "fora": "Mirassol",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2026-05-16",
+   "casa": "Fluminense",
+   "fora": "São Paulo",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2026-05-16",
+   "casa": "Internacional",
+   "fora": "Vasco",
+   "gols_casa": 4,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2026-05-16",
+   "casa": "Palmeiras",
+   "fora": "Cruzeiro",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2026-05-17",
+   "casa": "Athletico-PR",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2026-05-17",
+   "casa": "Bahia",
+   "fora": "Grêmio",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2026-05-17",
+   "casa": "Botafogo",
+   "fora": "Corinthians",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2026-05-17",
+   "casa": "Bragantino",
+   "fora": "Vitória",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2026-05-17",
+   "casa": "Chapecoense",
+   "fora": "Remo",
+   "gols_casa": 2,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 16,
+   "data": "2026-05-17",
+   "casa": "Santos",
+   "fora": "Coritiba",
+   "gols_casa": 0,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2026-05-23",
+   "casa": "Flamengo",
+   "fora": "Palmeiras",
+   "gols_casa": 0,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2026-05-23",
+   "casa": "Grêmio",
+   "fora": "Santos",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2026-05-23",
+   "casa": "Mirassol",
+   "fora": "Fluminense",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2026-05-23",
+   "casa": "São Paulo",
+   "fora": "Botafogo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2026-05-23",
+   "casa": "Vitória",
+   "fora": "Internacional",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2026-05-24",
+   "casa": "Corinthians",
+   "fora": "Atlético-MG",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2026-05-24",
+   "casa": "Cruzeiro",
+   "fora": "Chapecoense",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2026-05-24",
+   "casa": "Remo",
+   "fora": "Athletico-PR",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2026-05-24",
+   "casa": "Vasco",
+   "fora": "Bragantino",
+   "gols_casa": 0,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 17,
+   "data": "2026-05-25",
+   "casa": "Coritiba",
+   "fora": "Bahia",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2026-05-30",
+   "casa": "Athletico-PR",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2026-05-30",
+   "casa": "Bahia",
+   "fora": "Botafogo",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2026-05-30",
+   "casa": "Flamengo",
+   "fora": "Coritiba",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2026-05-30",
+   "casa": "Grêmio",
+   "fora": "Corinthians",
+   "gols_casa": 1,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2026-05-30",
+   "casa": "Santos",
+   "fora": "Vitória",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2026-05-31",
+   "casa": "Bragantino",
+   "fora": "Internacional",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2026-05-31",
+   "casa": "Cruzeiro",
+   "fora": "Fluminense",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2026-05-31",
+   "casa": "Palmeiras",
+   "fora": "Chapecoense",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2026-05-31",
+   "casa": "Remo",
+   "fora": "São Paulo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 18,
+   "data": "2026-05-31",
+   "casa": "Vasco",
+   "fora": "Atlético-MG",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2026-07-16",
+   "casa": "Botafogo",
+   "fora": "Santos",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2026-07-16",
+   "casa": "Vitória",
+   "fora": "Vasco",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2026-07-17",
+   "casa": "Fluminense",
+   "fora": "Bragantino",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2026-07-17",
+   "casa": "Mirassol",
+   "fora": "Grêmio",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2026-07-21",
+   "casa": "Atlético-MG",
+   "fora": "Bahia",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2026-07-22",
+   "casa": "Chapecoense",
+   "fora": "Flamengo",
+   "gols_casa": 0,
+   "gols_fora": 4,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2026-07-22",
+   "casa": "Coritiba",
+   "fora": "Palmeiras",
+   "gols_casa": 1,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2026-07-22",
+   "casa": "Internacional",
+   "fora": "Cruzeiro",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2026-07-22",
+   "casa": "São Paulo",
+   "fora": "Athletico-PR",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 19,
+   "data": "2026-07-23",
+   "casa": "Corinthians",
+   "fora": "Remo",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2026-07-25",
+   "casa": "Athletico-PR",
+   "fora": "Internacional",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2026-07-25",
+   "casa": "Santos",
+   "fora": "Chapecoense",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2026-07-25",
+   "casa": "Vasco",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2026-07-26",
+   "casa": "Bahia",
+   "fora": "Corinthians",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2026-07-26",
+   "casa": "Bragantino",
+   "fora": "Coritiba",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2026-07-26",
+   "casa": "Cruzeiro",
+   "fora": "Botafogo",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2026-07-26",
+   "casa": "Flamengo",
+   "fora": "São Paulo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2026-07-26",
+   "casa": "Grêmio",
+   "fora": "Fluminense",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2026-07-26",
+   "casa": "Palmeiras",
+   "fora": "Atlético-MG",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 20,
+   "data": "2026-07-26",
+   "casa": "Remo",
+   "fora": "Vitória",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2026-07-29",
+   "casa": "Fluminense",
+   "fora": "Bahia",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2026-07-29",
+   "casa": "Internacional",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2026-07-29",
+   "casa": "Mirassol",
+   "fora": "Remo",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2026-07-29",
+   "casa": "Vitória",
+   "fora": "Palmeiras",
+   "gols_casa": 0,
+   "gols_fora": 4,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2026-07-30",
+   "casa": "Corinthians",
+   "fora": "Athletico-PR",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2026-07-30",
+   "casa": "Coritiba",
+   "fora": "Cruzeiro",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2026-09-16",
+   "casa": "Botafogo",
+   "fora": "Grêmio",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 21,
+   "data": "2026-10-02",
+   "casa": "São Paulo",
+   "fora": "Santos",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142203se.pdf"
+  },
+  {
+   "rodada": 21,
+   "data": "2026-10-03",
+   "casa": "Atlético-MG",
+   "fora": "Bragantino",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142206se.pdf"
+  },
+  {
+   "rodada": 21,
+   "data": "2026-11-14",
+   "casa": "Chapecoense",
+   "fora": "Vasco",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142210se.pdf"
+  },
+  {
+   "rodada": 22,
+   "data": "2026-08-08",
+   "casa": "Botafogo",
+   "fora": "Fluminense",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2026-08-08",
+   "casa": "Coritiba",
+   "fora": "Chapecoense",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2026-08-08",
+   "casa": "Grêmio",
+   "fora": "São Paulo",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2026-08-08",
+   "casa": "Remo",
+   "fora": "Atlético-MG",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2026-08-09",
+   "casa": "Bahia",
+   "fora": "Vasco",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2026-08-09",
+   "casa": "Bragantino",
+   "fora": "Corinthians",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2026-08-09",
+   "casa": "Cruzeiro",
+   "fora": "Mirassol",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2026-08-09",
+   "casa": "Flamengo",
+   "fora": "Vitória",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2026-08-09",
+   "casa": "Palmeiras",
+   "fora": "Internacional",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 22,
+   "data": "2026-08-09",
+   "casa": "Santos",
+   "fora": "Athletico-PR",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2026-08-15",
+   "casa": "Athletico-PR",
+   "fora": "Bragantino",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2026-08-15",
+   "casa": "Fluminense",
+   "fora": "Palmeiras",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2026-08-15",
+   "casa": "São Paulo",
+   "fora": "Coritiba",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2026-08-16",
+   "casa": "Atlético-MG",
+   "fora": "Grêmio",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2026-08-16",
+   "casa": "Chapecoense",
+   "fora": "Bahia",
+   "gols_casa": 3,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2026-08-16",
+   "casa": "Corinthians",
+   "fora": "Cruzeiro",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2026-08-16",
+   "casa": "Mirassol",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 5,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2026-08-16",
+   "casa": "Vasco",
+   "fora": "Santos",
+   "gols_casa": 0,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2026-08-16",
+   "casa": "Vitória",
+   "fora": "Botafogo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 23,
+   "data": "2026-08-17",
+   "casa": "Internacional",
+   "fora": "Remo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2026-08-22",
+   "casa": "Cruzeiro",
+   "fora": "Flamengo",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2026-08-22",
+   "casa": "Fluminense",
+   "fora": "Remo",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2026-08-22",
+   "casa": "Internacional",
+   "fora": "Atlético-MG",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2026-08-23",
+   "casa": "Bragantino",
+   "fora": "Grêmio",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2026-08-23",
+   "casa": "Chapecoense",
+   "fora": "São Paulo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2026-08-23",
+   "casa": "Coritiba",
+   "fora": "Corinthians",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2026-08-23",
+   "casa": "Palmeiras",
+   "fora": "Vasco",
+   "gols_casa": 4,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2026-08-23",
+   "casa": "Santos",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2026-08-23",
+   "casa": "Vitória",
+   "fora": "Bahia",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 24,
+   "data": "2026-08-24",
+   "casa": "Botafogo",
+   "fora": "Athletico-PR",
+   "gols_casa": 2,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2026-08-29",
+   "casa": "Atlético-MG",
+   "fora": "Vitória",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2026-08-29",
+   "casa": "São Paulo",
+   "fora": "Bragantino",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2026-08-29",
+   "casa": "Vasco",
+   "fora": "Cruzeiro",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2026-08-30",
+   "casa": "Athletico-PR",
+   "fora": "Fluminense",
+   "gols_casa": 3,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2026-08-30",
+   "casa": "Bahia",
+   "fora": "Internacional",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2026-08-30",
+   "casa": "Corinthians",
+   "fora": "Santos",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2026-08-30",
+   "casa": "Flamengo",
+   "fora": "Botafogo",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2026-08-30",
+   "casa": "Grêmio",
+   "fora": "Chapecoense",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2026-08-30",
+   "casa": "Mirassol",
+   "fora": "Palmeiras",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 25,
+   "data": "2026-08-31",
+   "casa": "Remo",
+   "fora": "Coritiba",
+   "gols_casa": 2,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2026-09-05",
+   "casa": "Bragantino",
+   "fora": "Bahia",
+   "gols_casa": 2,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2026-09-05",
+   "casa": "Fluminense",
+   "fora": "Vasco",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2026-09-05",
+   "casa": "São Paulo",
+   "fora": "Atlético-MG",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2026-09-06",
+   "casa": "Botafogo",
+   "fora": "Palmeiras",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2026-09-06",
+   "casa": "Corinthians",
+   "fora": "Chapecoense",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2026-09-06",
+   "casa": "Coritiba",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2026-09-06",
+   "casa": "Cruzeiro",
+   "fora": "Athletico-PR",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2026-09-06",
+   "casa": "Internacional",
+   "fora": "Santos",
+   "gols_casa": 2,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2026-09-06",
+   "casa": "Remo",
+   "fora": "Flamengo",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 26,
+   "data": "2026-09-07",
+   "casa": "Vitória",
+   "fora": "Grêmio",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2026-09-11",
+   "casa": "Coritiba",
+   "fora": "Athletico-PR",
+   "gols_casa": 3,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2026-09-12",
+   "casa": "Atlético-MG",
+   "fora": "Fluminense",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2026-09-12",
+   "casa": "Botafogo",
+   "fora": "Bragantino",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2026-09-12",
+   "casa": "Chapecoense",
+   "fora": "Internacional",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2026-09-12",
+   "casa": "Grêmio",
+   "fora": "Vasco",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2026-09-12",
+   "casa": "Palmeiras",
+   "fora": "São Paulo",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2026-09-12",
+   "casa": "Santos",
+   "fora": "Cruzeiro",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2026-09-13",
+   "casa": "Flamengo",
+   "fora": "Corinthians",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2026-09-13",
+   "casa": "Mirassol",
+   "fora": "Vitória",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 27,
+   "data": "2026-09-14",
+   "casa": "Bahia",
+   "fora": "Remo",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2026-09-19",
+   "casa": "Atlético-MG",
+   "fora": "Chapecoense",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2026-09-19",
+   "casa": "Mirassol",
+   "fora": "Botafogo",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2026-09-19",
+   "casa": "Remo",
+   "fora": "Santos",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2026-09-19",
+   "casa": "São Paulo",
+   "fora": "Internacional",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2026-09-19",
+   "casa": "Vasco",
+   "fora": "Coritiba",
+   "gols_casa": 5,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2026-09-20",
+   "casa": "Athletico-PR",
+   "fora": "Bahia",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2026-09-20",
+   "casa": "Corinthians",
+   "fora": "Fluminense",
+   "gols_casa": 1,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2026-09-20",
+   "casa": "Flamengo",
+   "fora": "Bragantino",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2026-09-20",
+   "casa": "Grêmio",
+   "fora": "Palmeiras",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 28,
+   "data": "2026-09-20",
+   "casa": "Vitória",
+   "fora": "Cruzeiro",
+   "gols_casa": 1,
+   "gols_fora": 3,
+   "fonte": "openfootball"
+  },
+  {
+   "rodada": 29,
+   "data": "2026-10-07",
+   "casa": "Botafogo",
+   "fora": "Vasco",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142282se.pdf"
+  },
+  {
+   "rodada": 29,
+   "data": "2026-10-07",
+   "casa": "Bragantino",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142285se.pdf"
+  },
+  {
+   "rodada": 29,
+   "data": "2026-10-07",
+   "casa": "Cruzeiro",
+   "fora": "São Paulo",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142286se.pdf"
+  },
+  {
+   "rodada": 29,
+   "data": "2026-10-07",
+   "casa": "Internacional",
+   "fora": "Corinthians",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142287se.pdf"
+  },
+  {
+   "rodada": 29,
+   "data": "2026-10-07",
+   "casa": "Remo",
+   "fora": "Grêmio",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142290se.pdf"
+  },
+  {
+   "rodada": 29,
+   "data": "2026-10-07",
+   "casa": "Vitória",
+   "fora": "Chapecoense",
+   "gols_casa": 4,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142289se.pdf"
+  },
+  {
+   "rodada": 29,
+   "data": "2026-10-08",
+   "casa": "Athletico-PR",
+   "fora": "Atlético-MG",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142288se.pdf"
+  },
+  {
+   "rodada": 29,
+   "data": "2026-10-08",
+   "casa": "Fluminense",
+   "fora": "Coritiba",
+   "gols_casa": 4,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142281se.pdf"
+  },
+  {
+   "rodada": 29,
+   "data": "2026-10-08",
+   "casa": "Palmeiras",
+   "fora": "Bahia",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142284se.pdf"
+  },
+  {
+   "rodada": 29,
+   "data": "2026-10-08",
+   "casa": "Santos",
+   "fora": "Flamengo",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142283se.pdf"
+  },
+  {
+   "rodada": 30,
+   "data": "2026-10-10",
+   "casa": "São Paulo",
+   "fora": "Vitória",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142293se.pdf"
+  },
+  {
+   "rodada": 30,
+   "data": "2026-10-10",
+   "casa": "Vasco",
+   "fora": "Remo",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142292se.pdf"
+  },
+  {
+   "rodada": 30,
+   "data": "2026-10-11",
+   "casa": "Atlético-MG",
+   "fora": "Santos",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142296se.pdf"
+  },
+  {
+   "rodada": 30,
+   "data": "2026-10-11",
+   "casa": "Bahia",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142299se.pdf"
+  },
+  {
+   "rodada": 30,
+   "data": "2026-10-11",
+   "casa": "Flamengo",
+   "fora": "Fluminense",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142291se.pdf"
+  },
+  {
+   "rodada": 30,
+   "data": "2026-10-11",
+   "casa": "Grêmio",
+   "fora": "Internacional",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142297se.pdf"
+  },
+  {
+   "rodada": 30,
+   "data": "2026-10-11",
+   "casa": "Palmeiras",
+   "fora": "Corinthians",
+   "gols_casa": 4,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142294se.pdf"
+  },
+  {
+   "rodada": 30,
+   "data": "2026-10-12",
+   "casa": "Bragantino",
+   "fora": "Cruzeiro",
+   "gols_casa": 4,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142295se.pdf"
+  },
+  {
+   "rodada": 30,
+   "data": "2026-10-12",
+   "casa": "Chapecoense",
+   "fora": "Athletico-PR",
+   "gols_casa": 1,
+   "gols_fora": 4,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142300se.pdf"
+  },
+  {
+   "rodada": 30,
+   "data": "2026-10-12",
+   "casa": "Coritiba",
+   "fora": "Botafogo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142298se.pdf"
+  },
+  {
+   "rodada": 31,
+   "data": "2026-10-16",
+   "casa": "Mirassol",
+   "fora": "Internacional",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142305se.pdf"
+  },
+  {
+   "rodada": 31,
+   "data": "2026-10-17",
+   "casa": "Athletico-PR",
+   "fora": "Palmeiras",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142308se.pdf"
+  },
+  {
+   "rodada": 31,
+   "data": "2026-10-17",
+   "casa": "Atlético-MG",
+   "fora": "Coritiba",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142306se.pdf"
+  },
+  {
+   "rodada": 31,
+   "data": "2026-10-17",
+   "casa": "Botafogo",
+   "fora": "Chapecoense",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142302se.pdf"
+  },
+  {
+   "rodada": 31,
+   "data": "2026-10-17",
+   "casa": "São Paulo",
+   "fora": "Vasco",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142303se.pdf"
+  },
+  {
+   "rodada": 31,
+   "data": "2026-10-18",
+   "casa": "Bahia",
+   "fora": "Flamengo",
+   "gols_casa": 0,
+   "gols_fora": 3,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142309se.pdf"
+  },
+  {
+   "rodada": 31,
+   "data": "2026-10-18",
+   "casa": "Fluminense",
+   "fora": "Santos",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142301se.pdf"
+  },
+  {
+   "rodada": 31,
+   "data": "2026-10-18",
+   "casa": "Grêmio",
+   "fora": "Cruzeiro",
+   "gols_casa": 2,
+   "gols_fora": 4,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142307se.pdf"
+  },
+  {
+   "rodada": 31,
+   "data": "2026-10-18",
+   "casa": "Remo",
+   "fora": "Bragantino",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142310se.pdf"
+  },
+  {
+   "rodada": 31,
+   "data": "2026-10-19",
+   "casa": "Corinthians",
+   "fora": "Vitória",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142304se.pdf"
+  },
+  {
+   "rodada": 32,
+   "data": "2026-10-23",
+   "casa": "Cruzeiro",
+   "fora": "Remo",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142316se.pdf"
+  },
+  {
+   "rodada": 32,
+   "data": "2026-10-24",
+   "casa": "Chapecoense",
+   "fora": "Fluminense",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142320se.pdf"
+  },
+  {
+   "rodada": 32,
+   "data": "2026-10-24",
+   "casa": "Internacional",
+   "fora": "Botafogo",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142317se.pdf"
+  },
+  {
+   "rodada": 32,
+   "data": "2026-10-24",
+   "casa": "Mirassol",
+   "fora": "São Paulo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142315se.pdf"
+  },
+  {
+   "rodada": 32,
+   "data": "2026-10-24",
+   "casa": "Palmeiras",
+   "fora": "Bragantino",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142314se.pdf"
+  },
+  {
+   "rodada": 32,
+   "data": "2026-10-24",
+   "casa": "Santos",
+   "fora": "Bahia",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142313se.pdf"
+  },
+  {
+   "rodada": 32,
+   "data": "2026-10-24",
+   "casa": "Vasco",
+   "fora": "Corinthians",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142312se.pdf"
+  },
+  {
+   "rodada": 32,
+   "data": "2026-10-24",
+   "casa": "Vitória",
+   "fora": "Athletico-PR",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142319se.pdf"
+  },
+  {
+   "rodada": 32,
+   "data": "2026-10-26",
+   "casa": "Coritiba",
+   "fora": "Grêmio",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142318se.pdf"
+  },
+  {
+   "rodada": 32,
+   "data": "2026-10-26",
+   "casa": "Flamengo",
+   "fora": "Atlético-MG",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142311se.pdf"
+  },
+  {
+   "rodada": 33,
+   "data": "2026-10-28",
+   "casa": "Bahia",
+   "fora": "São Paulo",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142329se.pdf"
+  },
+  {
+   "rodada": 33,
+   "data": "2026-10-28",
+   "casa": "Bragantino",
+   "fora": "Chapecoense",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142325se.pdf"
+  },
+  {
+   "rodada": 33,
+   "data": "2026-10-28",
+   "casa": "Fluminense",
+   "fora": "Internacional",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142321se.pdf"
+  },
+  {
+   "rodada": 33,
+   "data": "2026-10-28",
+   "casa": "Remo",
+   "fora": "Botafogo",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142330se.pdf"
+  },
+  {
+   "rodada": 33,
+   "data": "2026-10-28",
+   "casa": "Santos",
+   "fora": "Palmeiras",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142323se.pdf"
+  },
+  {
+   "rodada": 33,
+   "data": "2026-10-29",
+   "casa": "Atlético-MG",
+   "fora": "Cruzeiro",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142326se.pdf"
+  },
+  {
+   "rodada": 33,
+   "data": "2026-10-29",
+   "casa": "Grêmio",
+   "fora": "Athletico-PR",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142327se.pdf"
+  },
+  {
+   "rodada": 33,
+   "data": "2026-10-29",
+   "casa": "Vasco",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 4,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142322se.pdf"
+  },
+  {
+   "rodada": 33,
+   "data": "2026-10-30",
+   "casa": "Corinthians",
+   "fora": "Mirassol",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142324se.pdf"
+  },
+  {
+   "rodada": 33,
+   "data": "2026-10-31",
+   "casa": "Coritiba",
+   "fora": "Vitória",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142328se.pdf"
+  },
+  {
+   "rodada": 34,
+   "data": "2026-11-02",
+   "casa": "Bragantino",
+   "fora": "Santos",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142335se.pdf"
+  },
+  {
+   "rodada": 34,
+   "data": "2026-11-03",
+   "casa": "Chapecoense",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142340se.pdf"
+  },
+  {
+   "rodada": 34,
+   "data": "2026-11-03",
+   "casa": "Internacional",
+   "fora": "Coritiba",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142337se.pdf"
+  },
+  {
+   "rodada": 34,
+   "data": "2026-11-04",
+   "casa": "Athletico-PR",
+   "fora": "Vasco",
+   "gols_casa": 1,
+   "gols_fora": 3,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142338se.pdf"
+  },
+  {
+   "rodada": 34,
+   "data": "2026-11-04",
+   "casa": "Botafogo",
+   "fora": "Atlético-MG",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142332se.pdf"
+  },
+  {
+   "rodada": 34,
+   "data": "2026-11-04",
+   "casa": "Flamengo",
+   "fora": "Grêmio",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142331se.pdf"
+  },
+  {
+   "rodada": 34,
+   "data": "2026-11-04",
+   "casa": "São Paulo",
+   "fora": "Corinthians",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142333se.pdf"
+  },
+  {
+   "rodada": 34,
+   "data": "2026-11-05",
+   "casa": "Cruzeiro",
+   "fora": "Bahia",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142336se.pdf"
+  },
+  {
+   "rodada": 34,
+   "data": "2026-11-05",
+   "casa": "Palmeiras",
+   "fora": "Remo",
+   "gols_casa": 6,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142334se.pdf"
+  },
+  {
+   "rodada": 34,
+   "data": "2026-11-06",
+   "casa": "Vitória",
+   "fora": "Fluminense",
+   "gols_casa": 0,
+   "gols_fora": 3,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142339se.pdf"
+  },
+  {
+   "rodada": 35,
+   "data": "2026-11-14",
+   "casa": "Mirassol",
+   "fora": "Atlético-MG",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142345se.pdf"
+  },
+  {
+   "rodada": 35,
+   "data": "2026-11-18",
+   "casa": "Corinthians",
+   "fora": "Botafogo",
+   "gols_casa": 4,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142344se.pdf"
+  },
+  {
+   "rodada": 35,
+   "data": "2026-11-18",
+   "casa": "Coritiba",
+   "fora": "Santos",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142348se.pdf"
+  },
+  {
+   "rodada": 35,
+   "data": "2026-11-18",
+   "casa": "Cruzeiro",
+   "fora": "Palmeiras",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142346se.pdf"
+  },
+  {
+   "rodada": 35,
+   "data": "2026-11-18",
+   "casa": "Flamengo",
+   "fora": "Athletico-PR",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142341se.pdf"
+  },
+  {
+   "rodada": 35,
+   "data": "2026-11-18",
+   "casa": "Grêmio",
+   "fora": "Bahia",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142347se.pdf"
+  },
+  {
+   "rodada": 35,
+   "data": "2026-11-18",
+   "casa": "Remo",
+   "fora": "Chapecoense",
+   "gols_casa": 2,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142350se.pdf"
+  },
+  {
+   "rodada": 35,
+   "data": "2026-11-19",
+   "casa": "São Paulo",
+   "fora": "Fluminense",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142343se.pdf"
+  },
+  {
+   "rodada": 35,
+   "data": "2026-11-19",
+   "casa": "Vasco",
+   "fora": "Internacional",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142342se.pdf"
+  },
+  {
+   "rodada": 35,
+   "data": "2026-11-19",
+   "casa": "Vitória",
+   "fora": "Bragantino",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142349se.pdf"
+  },
+  {
+   "rodada": 36,
+   "data": "2026-11-21",
+   "casa": "Bahia",
+   "fora": "Coritiba",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142359se.pdf"
+  },
+  {
+   "rodada": 36,
+   "data": "2026-11-21",
+   "casa": "Chapecoense",
+   "fora": "Cruzeiro",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142360se.pdf"
+  },
+  {
+   "rodada": 36,
+   "data": "2026-11-21",
+   "casa": "Palmeiras",
+   "fora": "Flamengo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142354se.pdf"
+  },
+  {
+   "rodada": 36,
+   "data": "2026-11-22",
+   "casa": "Athletico-PR",
+   "fora": "Remo",
+   "gols_casa": 4,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142358se.pdf"
+  },
+  {
+   "rodada": 36,
+   "data": "2026-11-22",
+   "casa": "Bragantino",
+   "fora": "Vasco",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142355se.pdf"
+  },
+  {
+   "rodada": 36,
+   "data": "2026-11-22",
+   "casa": "Fluminense",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142351se.pdf"
+  },
+  {
+   "rodada": 36,
+   "data": "2026-11-23",
+   "casa": "Botafogo",
+   "fora": "São Paulo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142352se.pdf"
+  },
+  {
+   "rodada": 36,
+   "data": "2026-11-23",
+   "casa": "Internacional",
+   "fora": "Vitória",
+   "gols_casa": 2,
+   "gols_fora": 5,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142357se.pdf"
+  },
+  {
+   "rodada": 36,
+   "data": "2026-11-23",
+   "casa": "Santos",
+   "fora": "Grêmio",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142353se.pdf"
+  },
+  {
+   "rodada": 36,
+   "data": "2026-11-25",
+   "casa": "Atlético-MG",
+   "fora": "Corinthians",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142356se.pdf"
+  },
+  {
+   "rodada": 37,
+   "data": "2026-11-24",
+   "casa": "Chapecoense",
+   "fora": "Palmeiras",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142370se.pdf"
+  },
+  {
+   "rodada": 37,
+   "data": "2026-11-26",
+   "casa": "São Paulo",
+   "fora": "Remo",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142363se.pdf"
+  },
+  {
+   "rodada": 37,
+   "data": "2026-11-27",
+   "casa": "Fluminense",
+   "fora": "Cruzeiro",
+   "gols_casa": 0,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142361se.pdf"
+  },
+  {
+   "rodada": 37,
+   "data": "2026-11-28",
+   "casa": "Botafogo",
+   "fora": "Bahia",
+   "gols_casa": 1,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142362se.pdf"
+  },
+  {
+   "rodada": 37,
+   "data": "2026-11-29",
+   "casa": "Atlético-MG",
+   "fora": "Vasco",
+   "gols_casa": 0,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142366se.pdf"
+  },
+  {
+   "rodada": 37,
+   "data": "2026-11-29",
+   "casa": "Corinthians",
+   "fora": "Grêmio",
+   "gols_casa": 3,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142364se.pdf"
+  },
+  {
+   "rodada": 37,
+   "data": "2026-11-29",
+   "casa": "Coritiba",
+   "fora": "Flamengo",
+   "gols_casa": 2,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142368se.pdf"
+  },
+  {
+   "rodada": 37,
+   "data": "2026-11-29",
+   "casa": "Internacional",
+   "fora": "Bragantino",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142367se.pdf"
+  },
+  {
+   "rodada": 37,
+   "data": "2026-11-29",
+   "casa": "Mirassol",
+   "fora": "Athletico-PR",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142365se.pdf"
+  },
+  {
+   "rodada": 37,
+   "data": "2026-11-29",
+   "casa": "Vitória",
+   "fora": "Santos",
+   "gols_casa": 2,
+   "gols_fora": 3,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142369se.pdf"
+  },
+  {
+   "rodada": 38,
+   "data": "2026-12-02",
+   "casa": "Athletico-PR",
+   "fora": "São Paulo",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142378se.pdf"
+  },
+  {
+   "rodada": 38,
+   "data": "2026-12-02",
+   "casa": "Bahia",
+   "fora": "Atlético-MG",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142379se.pdf"
+  },
+  {
+   "rodada": 38,
+   "data": "2026-12-02",
+   "casa": "Bragantino",
+   "fora": "Fluminense",
+   "gols_casa": 2,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142375se.pdf"
+  },
+  {
+   "rodada": 38,
+   "data": "2026-12-02",
+   "casa": "Cruzeiro",
+   "fora": "Internacional",
+   "gols_casa": 3,
+   "gols_fora": 2,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142376se.pdf"
+  },
+  {
+   "rodada": 38,
+   "data": "2026-12-02",
+   "casa": "Flamengo",
+   "fora": "Chapecoense",
+   "gols_casa": 0,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142371se.pdf"
+  },
+  {
+   "rodada": 38,
+   "data": "2026-12-02",
+   "casa": "Grêmio",
+   "fora": "Mirassol",
+   "gols_casa": 1,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142377se.pdf"
+  },
+  {
+   "rodada": 38,
+   "data": "2026-12-02",
+   "casa": "Palmeiras",
+   "fora": "Coritiba",
+   "gols_casa": 1,
+   "gols_fora": 1,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142374se.pdf"
+  },
+  {
+   "rodada": 38,
+   "data": "2026-12-02",
+   "casa": "Remo",
+   "fora": "Corinthians",
+   "gols_casa": 0,
+   "gols_fora": 3,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142380se.pdf"
+  },
+  {
+   "rodada": 38,
+   "data": "2026-12-02",
+   "casa": "Santos",
+   "fora": "Botafogo",
+   "gols_casa": 4,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142373se.pdf"
+  },
+  {
+   "rodada": 38,
+   "data": "2026-12-02",
+   "casa": "Vasco",
+   "fora": "Vitória",
+   "gols_casa": 3,
+   "gols_fora": 0,
+   "fonte": "cbf",
+   "sumula": "https://conteudo.cbf.com.br/sumulas/2026/142372se.pdf"
+  }
+ ]
+}
